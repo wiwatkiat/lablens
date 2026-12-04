@@ -6,6 +6,8 @@ Deploy บน Hugging Face Spaces: ตั้ง Secret ชื่อ GEMINI_API_K
 from __future__ import annotations
 
 import os
+import shutil
+import tempfile
 import threading
 import time
 from glob import glob
@@ -85,23 +87,33 @@ def analyze(files, sex, age, version):
         return ("ระบบมีผู้ใช้มาก กรุณาลองใหม่ในอีกสักครู่",) + empty[1:]
     overrides = {"sex": {"ชาย": "M", "หญิง": "F"}.get(sex), "age": int(age) if age else None}
     llm = get_llm()
+    # ทำงานกับสำเนาในโฟลเดอร์ชั่วคราว แล้วลบทิ้งทันทีหลังวิเคราะห์
+    # (ไฟล์ต้นฉบับใน cache ของ Gradio ถูกลบอัตโนมัติด้วย delete_cache ด้านล่าง)
+    work = tempfile.mkdtemp(prefix="lablens_")
     try:
+        paths = []
+        for f in files:
+            dst = os.path.join(work, os.path.basename(f))
+            shutil.copy(f, dst)
+            paths.append(dst)
         if version == "v1":
             from pipeline import run_v1
-            run = run_v1(llm, files)
+            run = run_v1(llm, paths)
         elif version == "v2":
             from pipeline import run_v2
-            run = run_v2(llm, files, overrides)
+            run = run_v2(llm, paths, overrides)
         else:
             from agent import run_v3
-            run = run_v3(llm, files, overrides)
+            run = run_v3(llm, paths, overrides)
+    except Exception as e:  # แจ้งผู้ใช้แทนการขึ้น Error เปล่า ๆ
+        msg = str(e)
+        if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "โควตา" in msg:
+            return ("โควตา API ของระบบเต็มชั่วคราว กรุณาลองใหม่ภายหลัง",) + empty[1:]
+        if "location is not supported" in msg:
+            return ("เซิร์ฟเวอร์อยู่ในภูมิภาคที่ Gemini API ไม่รองรับ (ผู้ดูแลต้องย้าย region)",) + empty[1:]
+        return (f"เกิดข้อผิดพลาด: {msg[:200]}",) + empty[1:]
     finally:
-        for f in files:  # ไม่เก็บไฟล์ที่ผู้ใช้อัปโหลด
-            if "/data/" not in str(f).replace("\\", "/"):
-                try:
-                    os.remove(f)
-                except OSError:
-                    pass
+        shutil.rmtree(work, ignore_errors=True)
     if not any(r.is_lab_report for r in run.reports):
         return ("เอกสารนี้ไม่ใช่ผลตรวจทางห้องปฏิบัติการที่ระบบรองรับ",) + empty[1:]
     banner = "\n\n".join(f"### {a}" for a in run.critical_alerts)
@@ -126,9 +138,10 @@ def sample_files():
     return sorted(glob("data/images/P018_*"))[:MAX_FILES]
 
 
-with gr.Blocks(title="LabLens") as demo:
+# ลบไฟล์ที่อัปโหลดออกจาก cache ทุก 10 นาที (ไฟล์อายุเกิน 30 นาที)
+with gr.Blocks(title="LabLens", delete_cache=(600, 1800)) as demo:
     gr.Markdown(f"# LabLens: ผู้ช่วยอ่านผลตรวจเลือด\n> **{DISCLAIMER}**\n\n"
-                "ระบบไม่เก็บไฟล์ที่อัปโหลด · อัปโหลดได้ไม่เกิน 3 ไฟล์ (ผลหลายปีจะเทียบแนวโน้มให้)")
+                "ระบบลบไฟล์ที่อัปโหลดอัตโนมัติภายในราว 30 นาที · ใช้เฉพาะเอกสารสังเคราะห์ ห้ามอัปโหลดผลตรวจจริง · อัปโหลดได้ไม่เกิน 3 ไฟล์ (ผลหลายปีจะเทียบแนวโน้มให้)")
     with gr.Row():
         with gr.Column(scale=1):
             files = gr.File(file_count="multiple", type="filepath", label="ผลตรวจ (ภาพหรือ PDF)",

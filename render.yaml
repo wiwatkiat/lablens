@@ -3,7 +3,7 @@ services:
     name: lablens
     runtime: python
     plan: free
-    region: singapore
+    region: oregon  # Gemini API ไม่รองรับคำขอจาก region singapore ของ Render
     buildCommand: pip install -r requirements.txt
     startCommand: python app.py
     envVars:
