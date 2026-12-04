@@ -10,7 +10,7 @@ pinned: false
 
 > LabLens ช่วยอ่านผลตรวจเท่านั้น **ไม่ใช่การวินิจฉัยหรือคำแนะนำทางการแพทย์**
 
-🔗 **Live demo:** (ใส่ลิงก์ Render — เปิดครั้งแรกอาจรอราว 1 นาที) · 🎥 **วิดีโอ:** (ใส่ลิงก์ YouTube) · 📊 **ผล eval:** `results/summary_test.csv`
+🔗  **Live demo:** https://lablens-ui9k.onrender.com (เปิดครั้งแรกอาจรอราว 1 นาที) · 🎥 **วิดีโอ:** (ใส่ลิงก์ YouTube) · 📊 **ผล eval:** `results/summary_test.csv`
 
 ## ระบบทำอะไร
 
