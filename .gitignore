@@ -1,0 +1,5 @@
+.env
+__pycache__/
+results_offline/
+*.pyc
+.ipynb_checkpoints/

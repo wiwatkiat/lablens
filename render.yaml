@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: lablens
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"
+      - key: LABLENS_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_API_KEY
+        sync: false # วางค่าในหน้า Render เท่านั้น ห้ามใส่ในไฟล์นี้
