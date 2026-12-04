@@ -1,0 +1,788 @@
+﻿report_id,patient_id,template,quality,code,raw_name,name_known,value,unit,ref_text,ref_low,ref_high,canonical_value,canonical_unit,flag,flag_source,critical
+P001_2024,P001,C,skewed,GLU,FBG,False,143.0,mg/dL,70-99,70.0,99.0,143.0,mg/dL,H,printed,False
+P001_2024,P001,C,skewed,CHOL,T-Chol,True,131.0,mg/dL,< 200,,200.0,131.0,mg/dL,N,printed,False
+P001_2024,P001,C,skewed,HDL,HDL,True,60.0,mg/dL,> 40,40.0,,60.0,mg/dL,N,printed,False
+P001_2024,P001,C,skewed,LDL,LDL,True,51.0,mg/dL,< 130,,130.0,51.0,mg/dL,N,printed,False
+P001_2024,P001,C,skewed,TG,Trig,False,100.0,mg/dL,-,,,100.0,mg/dL,N,fallback,False
+P001_2024,P001,C,skewed,BUN,BUN,True,14.0,mg/dL,7-20,7.0,20.0,14.0,mg/dL,N,printed,False
+P001_2024,P001,C,skewed,CREA,Cr,True,1.13,mg/dL,0.70-1.30,0.7,1.3,1.13,mg/dL,N,printed,False
+P001_2024,P001,C,skewed,EGFR,eGFR,True,83.0,mL/min/1.73m2,> 60,60.0,,83.0,mL/min/1.73m2,N,printed,False
+P001_2024,P001,C,skewed,AST,SGOT,True,24.0,U/L,-,,,24.0,U/L,N,fallback,False
+P001_2024,P001,C,skewed,ALT,SGPT,True,47.0,U/L,< 40,,40.0,47.0,U/L,H,printed,False
+P001_2024,P001,C,skewed,URIC,Uric,True,5.1,mg/dL,-,,,5.1,mg/dL,N,fallback,False
+P002_2023,P002,E,clean,GLU,Glucose,True,142.0,mg/dL,70-99,70.0,99.0,142.0,mg/dL,H,printed,False
+P002_2023,P002,E,clean,HBA1C,HbA1c,True,7.6,%,4.0-5.6,4.0,5.6,7.6,%,H,printed,False
+P002_2023,P002,E,clean,CHOL,Cholesterol,True,161.0,mg/dL,< 200,,200.0,161.0,mg/dL,N,printed,False
+P002_2023,P002,E,clean,HDL,HDL Cholesterol,True,45.0,mg/dL,> 40,40.0,,45.0,mg/dL,N,printed,False
+P002_2023,P002,E,clean,LDL,LDL Cholesterol,True,90.0,mg/dL,< 130,,130.0,90.0,mg/dL,N,printed,False
+P002_2023,P002,E,clean,TG,Triglyceride,True,130.0,mg/dL,< 150,,150.0,130.0,mg/dL,N,printed,False
+P002_2023,P002,E,clean,BUN,BUN,True,13.0,mg/dL,7-20,7.0,20.0,13.0,mg/dL,N,printed,False
+P002_2023,P002,E,clean,CREA,Creatinine,True,1.0,mg/dL,0.70-1.30,0.7,1.3,1.0,mg/dL,N,printed,False
+P002_2023,P002,E,clean,EGFR,eGFR,True,102.0,mL/min/1.73m2,> 60,60.0,,102.0,mL/min/1.73m2,N,printed,False
+P002_2023,P002,E,clean,AST,SGOT,True,19.0,U/L,< 40,,40.0,19.0,U/L,N,printed,False
+P002_2023,P002,E,clean,ALT,SGPT,True,15.0,U/L,< 40,,40.0,15.0,U/L,N,printed,False
+P002_2023,P002,E,clean,URIC,Uric Acid,True,6.2,mg/dL,3.4-7.0,3.4,7.0,6.2,mg/dL,N,printed,False
+P002_2023,P002,E,clean,NA,Sodium,True,140.0,mmol/L,136-145,136.0,145.0,140.0,mmol/L,N,printed,False
+P002_2023,P002,E,clean,K,Potassium,True,4.7,mmol/L,3.5-5.1,3.5,5.1,4.7,mmol/L,N,printed,False
+P002_2024,P002,E,skewed,GLU,Glucose,True,160.0,mg/dL,70-99,70.0,99.0,160.0,mg/dL,H,printed,False
+P002_2024,P002,E,skewed,HBA1C,HbA1c,True,6.9,%,4.0-5.6,4.0,5.6,6.9,%,H,printed,False
+P002_2024,P002,E,skewed,CHOL,Cholesterol,True,151.0,mg/dL,< 200,,200.0,151.0,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,HDL,HDL Cholesterol,True,48.0,mg/dL,> 40,40.0,,48.0,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,LDL,LDL Cholesterol,True,78.0,mg/dL,< 130,,130.0,78.0,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,TG,Triglyceride,True,127.0,mg/dL,< 150,,150.0,127.0,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,BUN,BUN,True,12.0,mg/dL,7-20,7.0,20.0,12.0,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,CREA,Creatinine,True,0.84,mg/dL,0.70-1.30,0.7,1.3,0.84,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,EGFR,eGFR,True,117.0,mL/min/1.73m2,> 60,60.0,,117.0,mL/min/1.73m2,N,printed,False
+P002_2024,P002,E,skewed,AST,SGOT,True,19.0,U/L,< 40,,40.0,19.0,U/L,N,printed,False
+P002_2024,P002,E,skewed,ALT,SGPT,True,14.0,U/L,< 40,,40.0,14.0,U/L,N,printed,False
+P002_2024,P002,E,skewed,URIC,Uric Acid,True,6.0,mg/dL,3.4-7.0,3.4,7.0,6.0,mg/dL,N,printed,False
+P002_2024,P002,E,skewed,K,Potassium,True,4.4,mmol/L,3.5-5.1,3.5,5.1,4.4,mmol/L,N,printed,False
+P003_2023,P003,C,skewed,GLU,FBG,False,86.0,mg/dL,-,,,86.0,mg/dL,N,fallback,False
+P003_2023,P003,C,skewed,CHOL,T-Chol,True,168.0,mg/dL,< 200,,200.0,168.0,mg/dL,N,printed,False
+P003_2023,P003,C,skewed,HDL,HDL,True,38.0,mg/dL,-,,,38.0,mg/dL,L,fallback,False
+P003_2023,P003,C,skewed,LDL,LDL,True,108.0,mg/dL,< 130,,130.0,108.0,mg/dL,N,printed,False
+P003_2023,P003,C,skewed,TG,Trig,False,108.0,mg/dL,-,,,108.0,mg/dL,N,fallback,False
+P003_2023,P003,C,skewed,BUN,BUN,True,14.0,mg/dL,-,,,14.0,mg/dL,N,fallback,False
+P003_2023,P003,C,skewed,CREA,Cr,True,0.91,mg/dL,0.70-1.30,0.7,1.3,0.91,mg/dL,N,printed,False
+P003_2023,P003,C,skewed,EGFR,eGFR,True,89.0,mL/min/1.73m2,> 60,60.0,,89.0,mL/min/1.73m2,N,printed,False
+P003_2023,P003,C,skewed,AST,SGOT,True,19.0,U/L,-,,,19.0,U/L,N,fallback,False
+P003_2023,P003,C,skewed,ALT,SGPT,True,33.0,U/L,< 40,,40.0,33.0,U/L,N,printed,False
+P003_2023,P003,C,skewed,URIC,Uric,True,5.6,mg/dL,3.4-7.0,3.4,7.0,5.6,mg/dL,N,printed,False
+P003_2024,P003,C,skewed,GLU,FBG,False,88.0,mg/dL,-,,,88.0,mg/dL,N,fallback,False
+P003_2024,P003,C,skewed,CHOL,T-Chol,True,167.0,mg/dL,< 200,,200.0,167.0,mg/dL,N,printed,False
+P003_2024,P003,C,skewed,HDL,HDL,True,37.0,mg/dL,> 40,40.0,,37.0,mg/dL,L,printed,False
+P003_2024,P003,C,skewed,TG,Trig,False,102.0,mg/dL,< 150,,150.0,102.0,mg/dL,N,printed,False
+P003_2024,P003,C,skewed,BUN,BUN,True,16.0,mg/dL,-,,,16.0,mg/dL,N,fallback,False
+P003_2024,P003,C,skewed,CREA,Cr,True,0.98,mg/dL,0.70-1.30,0.7,1.3,0.98,mg/dL,N,printed,False
+P003_2024,P003,C,skewed,EGFR,eGFR,True,82.0,mL/min/1.73m2,> 60,60.0,,82.0,mL/min/1.73m2,N,printed,False
+P003_2024,P003,C,skewed,AST,SGOT,True,18.0,U/L,< 40,,40.0,18.0,U/L,N,printed,False
+P003_2024,P003,C,skewed,ALT,SGPT,True,33.0,U/L,-,,,33.0,U/L,N,fallback,False
+P003_2024,P003,C,skewed,URIC,Uric,True,5.8,mg/dL,-,,,5.8,mg/dL,N,fallback,False
+P003_2025,P003,A,clean,GLU,น้ำตาลในเลือด (FBS),True,93.0,mg/dL,70-99,70.0,99.0,93.0,mg/dL,N,printed,False
+P003_2025,P003,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,5.2,%,4.0-5.6,4.0,5.6,5.2,%,N,printed,False
+P003_2025,P003,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,161.0,mg/dL,< 200,,200.0,161.0,mg/dL,N,printed,False
+P003_2025,P003,A,clean,HDL,ไขมันดี (HDL),True,37.0,mg/dL,> 40,40.0,,37.0,mg/dL,L,printed,False
+P003_2025,P003,A,clean,LDL,ไขมันเลว (LDL),True,102.0,mg/dL,< 130,,130.0,102.0,mg/dL,N,printed,False
+P003_2025,P003,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,110.0,mg/dL,< 150,,150.0,110.0,mg/dL,N,printed,False
+P003_2025,P003,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,16.0,mg/dL,7-20,7.0,20.0,16.0,mg/dL,N,printed,False
+P003_2025,P003,A,clean,CREA,ครีเอตินิน (Cr),True,0.95,mg/dL,0.70-1.30,0.7,1.3,0.95,mg/dL,N,printed,False
+P003_2025,P003,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,84.0,mL/min/1.73m2,> 60,60.0,,84.0,mL/min/1.73m2,N,printed,False
+P003_2025,P003,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,34.0,U/L,< 40,,40.0,34.0,U/L,N,printed,False
+P003_2025,P003,A,clean,URIC,กรดยูริก (Uric acid),True,6.2,mg/dL,3.4-7.0,3.4,7.0,6.2,mg/dL,N,printed,False
+P003_2025,P003,A,clean,NA,โซเดียม (Na),True,142.0,mmol/L,136-145,136.0,145.0,142.0,mmol/L,N,printed,False
+P004_2024,P004,B,clean,GLU,Fasting Plasma Glucose,True,75.0,mg/dL,70 - 99,70.0,99.0,75.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,HBA1C,Hemoglobin A1c,True,4.6,%,4.0 - 5.6,4.0,5.6,4.6,%,N,printed,False
+P004_2024,P004,B,clean,CHOL,Total Cholesterol,True,140.0,mg/dL,< 200,,200.0,140.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,HDL,HDL Cholesterol,True,41.0,mg/dL,> 40,40.0,,41.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,LDL,LDL Cholesterol,True,70.0,mg/dL,< 130,,130.0,70.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,TG,Triglyceride,True,143.0,mg/dL,< 150,,150.0,143.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,BUN,Blood Urea Nitrogen,True,10.0,mg/dL,7 - 20,7.0,20.0,10.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,CREA,Creatinine,True,0.9,mg/dL,0.70 - 1.30,0.7,1.3,0.9,mg/dL,N,printed,False
+P004_2024,P004,B,clean,EGFR,eGFR (CKD-EPI 2021),True,112.0,mL/min/1.73m2,> 60,60.0,,112.0,mL/min/1.73m2,N,printed,False
+P004_2024,P004,B,clean,AST,AST (SGOT),True,17.0,U/L,< 40,,40.0,17.0,U/L,N,printed,False
+P004_2024,P004,B,clean,ALT,ALT (SGPT),True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P004_2024,P004,B,clean,URIC,Uric Acid,True,7.0,mg/dL,3.4 - 7.0,3.4,7.0,7.0,mg/dL,N,printed,False
+P004_2024,P004,B,clean,NA,Sodium,True,143.0,mmol/L,136 - 145,136.0,145.0,143.0,mmol/L,N,printed,False
+P004_2024,P004,B,clean,K,Potassium,True,4.0,mmol/L,3.5 - 5.1,3.5,5.1,4.0,mmol/L,N,printed,False
+P005_2023,P005,D,clean,GLU,Glucose (fasting),True,6.7,mmol/L,3.9 - 5.5,3.9,5.5,120.721,mg/dL,H,printed,False
+P005_2023,P005,D,clean,HBA1C,HbA1c,True,6.2,%,4.0 - 5.6,4.0,5.6,6.2,%,H,printed,False
+P005_2023,P005,D,clean,HDL,HDL-C,True,1.25,mmol/L,> 1.29,1.29,,48.337,mg/dL,L,printed,False
+P005_2023,P005,D,clean,LDL,LDL-C,True,2.88,mmol/L,< 3.36,,3.36,111.369,mg/dL,N,printed,False
+P005_2023,P005,D,clean,TG,Triglycerides,True,1.04,mmol/L,< 1.69,,1.69,92.117,mg/dL,N,printed,False
+P005_2023,P005,D,clean,BUN,BUN,True,32.0,mg/dL,7 - 20,7.0,20.0,32.0,mg/dL,H,printed,False
+P005_2023,P005,D,clean,CREA,Creatinine,True,148.0,umol/L,53 - 97,53.0,97.0,1.674,mg/dL,H,printed,False
+P005_2023,P005,D,clean,EGFR,eGFR,True,41.0,mL/min/1.73m2,> 60,60.0,,41.0,mL/min/1.73m2,L,printed,False
+P005_2023,P005,D,clean,AST,AST,True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P005_2023,P005,D,clean,ALT,ALT,True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P005_2023,P005,D,clean,URIC,Uric acid,True,4.6,mg/dL,2.4 - 5.7,2.4,5.7,4.6,mg/dL,N,printed,False
+P005_2023,P005,D,clean,NA,Sodium,True,138.0,mmol/L,136 - 145,136.0,145.0,138.0,mmol/L,N,printed,False
+P005_2023,P005,D,clean,K,Potassium,True,4.1,mmol/L,3.5 - 5.1,3.5,5.1,4.1,mmol/L,N,printed,False
+P005_2024,P005,A,blurry,GLU,น้ำตาลในเลือด (FBS),True,110.0,mg/dL,70-99,70.0,99.0,110.0,mg/dL,H,printed,False
+P005_2024,P005,A,blurry,HBA1C,น้ำตาลสะสม (HbA1c),True,5.7,%,4.0-5.6,4.0,5.6,5.7,%,H,printed,False
+P005_2024,P005,A,blurry,CHOL,คอเลสเตอรอลรวม (Chol),True,160.0,mg/dL,< 200,,200.0,160.0,mg/dL,N,printed,False
+P005_2024,P005,A,blurry,HDL,ไขมันดี (HDL),True,50.0,mg/dL,> 50,50.0,,50.0,mg/dL,N,printed,False
+P005_2024,P005,A,blurry,LDL,ไขมันเลว (LDL),True,92.0,mg/dL,< 130,,130.0,92.0,mg/dL,N,printed,False
+P005_2024,P005,A,blurry,TG,ไตรกลีเซอไรด์ (TG),True,92.0,mg/dL,< 150,,150.0,92.0,mg/dL,N,printed,False
+P005_2024,P005,A,blurry,BUN,ยูเรียไนโตรเจน (BUN),True,32.0,mg/dL,7-20,7.0,20.0,32.0,mg/dL,H,printed,False
+P005_2024,P005,A,blurry,CREA,ครีเอตินิน (Cr),True,1.62,mg/dL,0.60-1.10,0.6,1.1,1.62,mg/dL,H,printed,False
+P005_2024,P005,A,blurry,EGFR,อัตราการกรองของไต (eGFR),True,42.0,mL/min/1.73m2,> 60,60.0,,42.0,mL/min/1.73m2,L,printed,False
+P005_2024,P005,A,blurry,AST,เอนไซม์ตับ AST (AST),True,28.0,U/L,< 40,,40.0,28.0,U/L,N,printed,False
+P005_2024,P005,A,blurry,ALT,เอนไซม์ตับ ALT (ALT),True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P005_2024,P005,A,blurry,URIC,กรดยูริก (Uric acid),True,4.3,mg/dL,2.4-5.7,2.4,5.7,4.3,mg/dL,N,printed,False
+P005_2024,P005,A,blurry,NA,โซเดียม (Na),True,138.0,mmol/L,136-145,136.0,145.0,138.0,mmol/L,N,printed,False
+P005_2024,P005,A,blurry,K,โพแทสเซียม (K),True,3.6,mmol/L,3.5-5.1,3.5,5.1,3.6,mmol/L,N,printed,False
+P005_2025,P005,C,clean,GLU,FBG,False,95.0,mg/dL,70-99,70.0,99.0,95.0,mg/dL,N,printed,False
+P005_2025,P005,C,clean,CHOL,T-Chol,True,158.0,mg/dL,-,,,158.0,mg/dL,N,fallback,False
+P005_2025,P005,C,clean,HDL,HDL,True,52.0,mg/dL,> 50,50.0,,52.0,mg/dL,N,printed,False
+P005_2025,P005,C,clean,LDL,LDL,True,89.0,mg/dL,< 130,,130.0,89.0,mg/dL,N,printed,False
+P005_2025,P005,C,clean,TG,Trig,False,83.0,mg/dL,-,,,83.0,mg/dL,N,fallback,False
+P005_2025,P005,C,clean,BUN,BUN,True,28.0,mg/dL,-,,,28.0,mg/dL,H,fallback,False
+P005_2025,P005,C,clean,CREA,Cr,True,1.46,mg/dL,0.60-1.10,0.6,1.1,1.46,mg/dL,H,printed,False
+P005_2025,P005,C,clean,EGFR,eGFR,True,48.0,mL/min/1.73m2,> 60,60.0,,48.0,mL/min/1.73m2,L,printed,False
+P005_2025,P005,C,clean,AST,SGOT,True,27.0,U/L,< 40,,40.0,27.0,U/L,N,printed,False
+P005_2025,P005,C,clean,ALT,SGPT,True,28.0,U/L,< 40,,40.0,28.0,U/L,N,printed,False
+P005_2025,P005,C,clean,URIC,Uric,True,3.9,mg/dL,-,,,3.9,mg/dL,N,fallback,False
+P006_2023,P006,B,blurry,GLU,Fasting Plasma Glucose,True,111.0,mg/dL,70 - 99,70.0,99.0,111.0,mg/dL,H,printed,False
+P006_2023,P006,B,blurry,HBA1C,Hemoglobin A1c,True,6.0,%,4.0 - 5.6,4.0,5.6,6.0,%,H,printed,False
+P006_2023,P006,B,blurry,CHOL,Total Cholesterol,True,179.0,mg/dL,< 200,,200.0,179.0,mg/dL,N,printed,False
+P006_2023,P006,B,blurry,LDL,LDL Cholesterol,True,96.0,mg/dL,< 130,,130.0,96.0,mg/dL,N,printed,False
+P006_2023,P006,B,blurry,TG,Triglyceride,True,102.0,mg/dL,< 150,,150.0,102.0,mg/dL,N,printed,False
+P006_2023,P006,B,blurry,BUN,Blood Urea Nitrogen,True,11.0,mg/dL,7 - 20,7.0,20.0,11.0,mg/dL,N,printed,False
+P006_2023,P006,B,blurry,CREA,Creatinine,True,0.58,mg/dL,0.60 - 1.10,0.6,1.1,0.58,mg/dL,L,printed,False
+P006_2023,P006,B,blurry,EGFR,eGFR (CKD-EPI 2021),True,105.0,mL/min/1.73m2,> 60,60.0,,105.0,mL/min/1.73m2,N,printed,False
+P006_2023,P006,B,blurry,AST,AST (SGOT),True,51.0,U/L,< 40,,40.0,51.0,U/L,H,printed,False
+P006_2023,P006,B,blurry,ALT,ALT (SGPT),True,71.0,U/L,< 40,,40.0,71.0,U/L,H,printed,False
+P006_2023,P006,B,blurry,URIC,Uric Acid,True,4.2,mg/dL,2.4 - 5.7,2.4,5.7,4.2,mg/dL,N,printed,False
+P006_2023,P006,B,blurry,NA,Sodium,True,140.0,mmol/L,136 - 145,136.0,145.0,140.0,mmol/L,N,printed,False
+P006_2023,P006,B,blurry,K,Potassium,True,4.0,mmol/L,3.5 - 5.1,3.5,5.1,4.0,mmol/L,N,printed,False
+P006_2024,P006,B,clean,GLU,Fasting Plasma Glucose,True,120.0,mg/dL,70 - 99,70.0,99.0,120.0,mg/dL,H,printed,False
+P006_2024,P006,B,clean,HBA1C,Hemoglobin A1c,True,6.3,%,4.0 - 5.6,4.0,5.6,6.3,%,H,printed,False
+P006_2024,P006,B,clean,CHOL,Total Cholesterol,True,218.0,mg/dL,< 200,,200.0,218.0,mg/dL,H,printed,False
+P006_2024,P006,B,clean,HDL,HDL Cholesterol,True,52.0,mg/dL,> 50,50.0,,52.0,mg/dL,N,printed,False
+P006_2024,P006,B,clean,LDL,LDL Cholesterol,True,143.0,mg/dL,< 130,,130.0,143.0,mg/dL,H,printed,False
+P006_2024,P006,B,clean,BUN,Blood Urea Nitrogen,True,12.0,mg/dL,7 - 20,7.0,20.0,12.0,mg/dL,N,printed,False
+P006_2024,P006,B,clean,CREA,Creatinine,True,0.65,mg/dL,0.60 - 1.10,0.6,1.1,0.65,mg/dL,N,printed,False
+P006_2024,P006,B,clean,EGFR,eGFR (CKD-EPI 2021),True,102.0,mL/min/1.73m2,> 60,60.0,,102.0,mL/min/1.73m2,N,printed,False
+P006_2024,P006,B,clean,AST,AST (SGOT),True,55.0,U/L,< 40,,40.0,55.0,U/L,H,printed,False
+P006_2024,P006,B,clean,ALT,ALT (SGPT),True,71.0,U/L,< 40,,40.0,71.0,U/L,H,printed,False
+P006_2024,P006,B,clean,URIC,Uric Acid,True,4.5,mg/dL,2.4 - 5.7,2.4,5.7,4.5,mg/dL,N,printed,False
+P006_2024,P006,B,clean,NA,Sodium,True,140.0,mmol/L,136 - 145,136.0,145.0,140.0,mmol/L,N,printed,False
+P006_2025,P006,B,clean,GLU,Fasting Plasma Glucose,True,129.0,mg/dL,70 - 99,70.0,99.0,129.0,mg/dL,H,printed,False
+P006_2025,P006,B,clean,HBA1C,Hemoglobin A1c,True,6.7,%,4.0 - 5.6,4.0,5.6,6.7,%,H,printed,False
+P006_2025,P006,B,clean,CHOL,Total Cholesterol,True,220.0,mg/dL,< 200,,200.0,220.0,mg/dL,H,printed,False
+P006_2025,P006,B,clean,HDL,HDL Cholesterol,True,47.0,mg/dL,> 50,50.0,,47.0,mg/dL,L,printed,False
+P006_2025,P006,B,clean,LDL,LDL Cholesterol,True,149.0,mg/dL,< 130,,130.0,149.0,mg/dL,H,printed,False
+P006_2025,P006,B,clean,TG,Triglyceride,True,122.0,mg/dL,< 150,,150.0,122.0,mg/dL,N,printed,False
+P006_2025,P006,B,clean,BUN,Blood Urea Nitrogen,True,12.0,mg/dL,7 - 20,7.0,20.0,12.0,mg/dL,N,printed,False
+P006_2025,P006,B,clean,CREA,Creatinine,True,0.7,mg/dL,0.60 - 1.10,0.6,1.1,0.7,mg/dL,N,printed,False
+P006_2025,P006,B,clean,EGFR,eGFR (CKD-EPI 2021),True,99.0,mL/min/1.73m2,> 60,60.0,,99.0,mL/min/1.73m2,N,printed,False
+P006_2025,P006,B,clean,AST,AST (SGOT),True,56.0,U/L,< 40,,40.0,56.0,U/L,H,printed,False
+P006_2025,P006,B,clean,ALT,ALT (SGPT),True,77.0,U/L,< 40,,40.0,77.0,U/L,H,printed,False
+P006_2025,P006,B,clean,URIC,Uric Acid,True,5.2,mg/dL,2.4 - 5.7,2.4,5.7,5.2,mg/dL,N,printed,False
+P006_2025,P006,B,clean,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P006_2025,P006,B,clean,K,Potassium,True,3.7,mmol/L,3.5 - 5.1,3.5,5.1,3.7,mmol/L,N,printed,False
+P007_2023,P007,A,clean,GLU,น้ำตาลในเลือด (FBS),True,193.0,mg/dL,70-99,70.0,99.0,193.0,mg/dL,H,printed,False
+P007_2023,P007,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,177.0,mg/dL,< 200,,200.0,177.0,mg/dL,N,printed,False
+P007_2023,P007,A,clean,HDL,ไขมันดี (HDL),True,61.0,mg/dL,> 50,50.0,,61.0,mg/dL,N,printed,False
+P007_2023,P007,A,clean,LDL,ไขมันเลว (LDL),True,93.0,mg/dL,< 130,,130.0,93.0,mg/dL,N,printed,False
+P007_2023,P007,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,119.0,mg/dL,< 150,,150.0,119.0,mg/dL,N,printed,False
+P007_2023,P007,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,9.0,mg/dL,7-20,7.0,20.0,9.0,mg/dL,N,printed,False
+P007_2023,P007,A,clean,CREA,ครีเอตินิน (Cr),True,0.57,mg/dL,0.60-1.10,0.6,1.1,0.57,mg/dL,L,printed,False
+P007_2023,P007,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,110.0,mL/min/1.73m2,> 60,60.0,,110.0,mL/min/1.73m2,N,printed,False
+P007_2023,P007,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,56.0,U/L,< 40,,40.0,56.0,U/L,H,printed,False
+P007_2023,P007,A,clean,URIC,กรดยูริก (Uric acid),True,5.4,mg/dL,2.4-5.7,2.4,5.7,5.4,mg/dL,N,printed,False
+P007_2023,P007,A,clean,NA,โซเดียม (Na),True,139.0,mmol/L,136-145,136.0,145.0,139.0,mmol/L,N,printed,False
+P007_2023,P007,A,clean,K,โพแทสเซียม (K),True,3.9,mmol/L,3.5-5.1,3.5,5.1,3.9,mmol/L,N,printed,False
+P007_2024,P007,A,clean,GLU,น้ำตาลในเลือด (FBS),True,194.0,mg/dL,70-99,70.0,99.0,194.0,mg/dL,H,printed,False
+P007_2024,P007,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,8.3,%,4.0-5.6,4.0,5.6,8.3,%,H,printed,False
+P007_2024,P007,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,204.0,mg/dL,< 200,,200.0,204.0,mg/dL,H,printed,False
+P007_2024,P007,A,clean,HDL,ไขมันดี (HDL),True,59.0,mg/dL,> 50,50.0,,59.0,mg/dL,N,printed,False
+P007_2024,P007,A,clean,LDL,ไขมันเลว (LDL),True,122.0,mg/dL,< 130,,130.0,122.0,mg/dL,N,printed,False
+P007_2024,P007,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,114.0,mg/dL,< 150,,150.0,114.0,mg/dL,N,printed,False
+P007_2024,P007,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,10.0,mg/dL,7-20,7.0,20.0,10.0,mg/dL,N,printed,False
+P007_2024,P007,A,clean,CREA,ครีเอตินิน (Cr),True,0.63,mg/dL,0.60-1.10,0.6,1.1,0.63,mg/dL,N,printed,False
+P007_2024,P007,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,107.0,mL/min/1.73m2,> 60,60.0,,107.0,mL/min/1.73m2,N,printed,False
+P007_2024,P007,A,clean,AST,เอนไซม์ตับ AST (AST),True,59.0,U/L,< 40,,40.0,59.0,U/L,H,printed,False
+P007_2024,P007,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,59.0,U/L,< 40,,40.0,59.0,U/L,H,printed,False
+P007_2024,P007,A,clean,URIC,กรดยูริก (Uric acid),True,5.2,mg/dL,2.4-5.7,2.4,5.7,5.2,mg/dL,N,printed,False
+P007_2024,P007,A,clean,NA,โซเดียม (Na),True,138.0,mmol/L,136-145,136.0,145.0,138.0,mmol/L,N,printed,False
+P007_2024,P007,A,clean,K,โพแทสเซียม (K),True,4.2,mmol/L,3.5-5.1,3.5,5.1,4.2,mmol/L,N,printed,False
+P008_2024,P008,B,skewed,GLU,Fasting Plasma Glucose,True,109.0,mg/dL,70 - 99,70.0,99.0,109.0,mg/dL,H,printed,False
+P008_2024,P008,B,skewed,HBA1C,Hemoglobin A1c,True,5.7,%,4.0 - 5.6,4.0,5.6,5.7,%,H,printed,False
+P008_2024,P008,B,skewed,CHOL,Total Cholesterol,True,200.0,mg/dL,< 200,,200.0,200.0,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,HDL,HDL Cholesterol,True,62.0,mg/dL,> 40,40.0,,62.0,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,LDL,LDL Cholesterol,True,121.0,mg/dL,< 130,,130.0,121.0,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,TG,Triglyceride,True,84.0,mg/dL,< 150,,150.0,84.0,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,BUN,Blood Urea Nitrogen,True,12.0,mg/dL,7 - 20,7.0,20.0,12.0,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,CREA,Creatinine,True,0.98,mg/dL,0.70 - 1.30,0.7,1.3,0.98,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,EGFR,eGFR (CKD-EPI 2021),True,98.0,mL/min/1.73m2,> 60,60.0,,98.0,mL/min/1.73m2,N,printed,False
+P008_2024,P008,B,skewed,AST,AST (SGOT),True,22.0,U/L,< 40,,40.0,22.0,U/L,N,printed,False
+P008_2024,P008,B,skewed,ALT,ALT (SGPT),True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P008_2024,P008,B,skewed,URIC,Uric Acid,True,4.3,mg/dL,3.4 - 7.0,3.4,7.0,4.3,mg/dL,N,printed,False
+P008_2024,P008,B,skewed,NA,Sodium,True,141.0,mmol/L,136 - 145,136.0,145.0,141.0,mmol/L,N,printed,False
+P008_2024,P008,B,skewed,K,Potassium,True,3.8,mmol/L,3.5 - 5.1,3.5,5.1,3.8,mmol/L,N,printed,False
+P008_2025,P008,B,clean,GLU,Fasting Plasma Glucose,True,103.0,mg/dL,70 - 99,70.0,99.0,103.0,mg/dL,H,printed,False
+P008_2025,P008,B,clean,HBA1C,Hemoglobin A1c,True,5.5,%,4.0 - 5.6,4.0,5.6,5.5,%,N,printed,False
+P008_2025,P008,B,clean,CHOL,Total Cholesterol,True,193.0,mg/dL,< 200,,200.0,193.0,mg/dL,N,printed,False
+P008_2025,P008,B,clean,HDL,HDL Cholesterol,True,64.0,mg/dL,> 40,40.0,,64.0,mg/dL,N,printed,False
+P008_2025,P008,B,clean,TG,Triglyceride,True,92.0,mg/dL,< 150,,150.0,92.0,mg/dL,N,printed,False
+P008_2025,P008,B,clean,BUN,Blood Urea Nitrogen,True,12.0,mg/dL,7 - 20,7.0,20.0,12.0,mg/dL,N,printed,False
+P008_2025,P008,B,clean,CREA,Creatinine,True,0.98,mg/dL,0.70 - 1.30,0.7,1.3,0.98,mg/dL,N,printed,False
+P008_2025,P008,B,clean,EGFR,eGFR (CKD-EPI 2021),True,98.0,mL/min/1.73m2,> 60,60.0,,98.0,mL/min/1.73m2,N,printed,False
+P008_2025,P008,B,clean,AST,AST (SGOT),True,22.0,U/L,< 40,,40.0,22.0,U/L,N,printed,False
+P008_2025,P008,B,clean,ALT,ALT (SGPT),True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P008_2025,P008,B,clean,URIC,Uric Acid,True,4.4,mg/dL,3.4 - 7.0,3.4,7.0,4.4,mg/dL,N,printed,False
+P008_2025,P008,B,clean,K,Potassium,True,4.0,mmol/L,3.5 - 5.1,3.5,5.1,4.0,mmol/L,N,printed,False
+P009_2023,P009,B,blurry,GLU,Fasting Plasma Glucose,True,95.0,mg/dL,70 - 99,70.0,99.0,95.0,mg/dL,N,printed,False
+P009_2023,P009,B,blurry,HBA1C,Hemoglobin A1c,True,5.5,%,4.0 - 5.6,4.0,5.6,5.5,%,N,printed,False
+P009_2023,P009,B,blurry,CHOL,Total Cholesterol,True,216.0,mg/dL,< 200,,200.0,216.0,mg/dL,H,printed,False
+P009_2023,P009,B,blurry,HDL,HDL Cholesterol,True,53.0,mg/dL,> 50,50.0,,53.0,mg/dL,N,printed,False
+P009_2023,P009,B,blurry,LDL,LDL Cholesterol,True,137.0,mg/dL,< 130,,130.0,137.0,mg/dL,H,printed,False
+P009_2023,P009,B,blurry,TG,Triglyceride,True,132.0,mg/dL,< 150,,150.0,132.0,mg/dL,N,printed,False
+P009_2023,P009,B,blurry,BUN,Blood Urea Nitrogen,True,12.0,mg/dL,7 - 20,7.0,20.0,12.0,mg/dL,N,printed,False
+P009_2023,P009,B,blurry,CREA,Creatinine,True,0.78,mg/dL,0.60 - 1.10,0.6,1.1,0.78,mg/dL,N,printed,False
+P009_2023,P009,B,blurry,EGFR,eGFR (CKD-EPI 2021),True,82.0,mL/min/1.73m2,> 60,60.0,,82.0,mL/min/1.73m2,N,printed,False
+P009_2023,P009,B,blurry,AST,AST (SGOT),True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P009_2023,P009,B,blurry,ALT,ALT (SGPT),True,34.0,U/L,< 40,,40.0,34.0,U/L,N,printed,False
+P009_2023,P009,B,blurry,URIC,Uric Acid,True,4.1,mg/dL,2.4 - 5.7,2.4,5.7,4.1,mg/dL,N,printed,False
+P009_2023,P009,B,blurry,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P009_2023,P009,B,blurry,K,Potassium,True,4.4,mmol/L,3.5 - 5.1,3.5,5.1,4.4,mmol/L,N,printed,False
+P009_2024,P009,E,blurry,GLU,Glucose,True,101.0,mg/dL,70-99,70.0,99.0,101.0,mg/dL,H,printed,False
+P009_2024,P009,E,blurry,HBA1C,HbA1c,True,6.1,%,4.0-5.6,4.0,5.6,6.1,%,H,printed,False
+P009_2024,P009,E,blurry,CHOL,Cholesterol,True,258.0,mg/dL,< 200,,200.0,258.0,mg/dL,H,printed,False
+P009_2024,P009,E,blurry,HDL,HDL Cholesterol,True,48.0,mg/dL,> 50,50.0,,48.0,mg/dL,L,printed,False
+P009_2024,P009,E,blurry,LDL,LDL Cholesterol,True,179.0,mg/dL,< 130,,130.0,179.0,mg/dL,H,printed,False
+P009_2024,P009,E,blurry,TG,Triglyceride,True,155.0,mg/dL,< 150,,150.0,155.0,mg/dL,H,printed,False
+P009_2024,P009,E,blurry,CREA,Creatinine,True,0.85,mg/dL,0.60-1.10,0.6,1.1,0.85,mg/dL,N,printed,False
+P009_2024,P009,E,blurry,EGFR,eGFR,True,73.0,mL/min/1.73m2,> 60,60.0,,73.0,mL/min/1.73m2,N,printed,False
+P009_2024,P009,E,blurry,AST,SGOT,True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P009_2024,P009,E,blurry,ALT,SGPT,True,37.0,U/L,< 40,,40.0,37.0,U/L,N,printed,False
+P009_2024,P009,E,blurry,URIC,Uric Acid,True,4.4,mg/dL,2.4-5.7,2.4,5.7,4.4,mg/dL,N,printed,False
+P009_2024,P009,E,blurry,NA,Sodium,True,139.0,mmol/L,136-145,136.0,145.0,139.0,mmol/L,N,printed,False
+P009_2025,P009,B,clean,GLU,Fasting Plasma Glucose,True,95.0,mg/dL,70 - 99,70.0,99.0,95.0,mg/dL,N,printed,False
+P009_2025,P009,B,clean,HBA1C,Hemoglobin A1c,True,5.6,%,4.0 - 5.6,4.0,5.6,5.6,%,N,printed,False
+P009_2025,P009,B,clean,HDL,HDL Cholesterol,True,47.0,mg/dL,> 50,50.0,,47.0,mg/dL,L,printed,False
+P009_2025,P009,B,clean,LDL,LDL Cholesterol,True,193.0,mg/dL,< 130,,130.0,193.0,mg/dL,H,printed,False
+P009_2025,P009,B,clean,TG,Triglyceride,True,146.0,mg/dL,< 150,,150.0,146.0,mg/dL,N,printed,False
+P009_2025,P009,B,clean,BUN,Blood Urea Nitrogen,True,12.0,mg/dL,7 - 20,7.0,20.0,12.0,mg/dL,N,printed,False
+P009_2025,P009,B,clean,CREA,Creatinine,True,0.86,mg/dL,0.60 - 1.10,0.6,1.1,0.86,mg/dL,N,printed,False
+P009_2025,P009,B,clean,EGFR,eGFR (CKD-EPI 2021),True,71.0,mL/min/1.73m2,> 60,60.0,,71.0,mL/min/1.73m2,N,printed,False
+P009_2025,P009,B,clean,AST,AST (SGOT),True,26.0,U/L,< 40,,40.0,26.0,U/L,N,printed,False
+P009_2025,P009,B,clean,ALT,ALT (SGPT),True,37.0,U/L,< 40,,40.0,37.0,U/L,N,printed,False
+P009_2025,P009,B,clean,URIC,Uric Acid,True,4.7,mg/dL,2.4 - 5.7,2.4,5.7,4.7,mg/dL,N,printed,False
+P009_2025,P009,B,clean,NA,Sodium,True,140.0,mmol/L,136 - 145,136.0,145.0,140.0,mmol/L,N,printed,False
+P009_2025,P009,B,clean,K,Potassium,True,4.6,mmol/L,3.5 - 5.1,3.5,5.1,4.6,mmol/L,N,printed,False
+P010_2023,P010,B,clean,GLU,Fasting Plasma Glucose,True,168.0,mg/dL,70 - 99,70.0,99.0,168.0,mg/dL,H,printed,False
+P010_2023,P010,B,clean,HBA1C,Hemoglobin A1c,True,7.7,%,4.0 - 5.6,4.0,5.6,7.7,%,H,printed,False
+P010_2023,P010,B,clean,CHOL,Total Cholesterol,True,183.0,mg/dL,< 200,,200.0,183.0,mg/dL,N,printed,False
+P010_2023,P010,B,clean,HDL,HDL Cholesterol,True,63.0,mg/dL,> 40,40.0,,63.0,mg/dL,N,printed,False
+P010_2023,P010,B,clean,LDL,LDL Cholesterol,True,95.0,mg/dL,< 130,,130.0,95.0,mg/dL,N,printed,False
+P010_2023,P010,B,clean,TG,Triglyceride,True,119.0,mg/dL,< 150,,150.0,119.0,mg/dL,N,printed,False
+P010_2023,P010,B,clean,BUN,Blood Urea Nitrogen,True,9.0,mg/dL,7 - 20,7.0,20.0,9.0,mg/dL,N,printed,False
+P010_2023,P010,B,clean,CREA,Creatinine,True,0.88,mg/dL,0.70 - 1.30,0.7,1.3,0.88,mg/dL,N,printed,False
+P010_2023,P010,B,clean,EGFR,eGFR (CKD-EPI 2021),True,110.0,mL/min/1.73m2,> 60,60.0,,110.0,mL/min/1.73m2,N,printed,False
+P010_2023,P010,B,clean,AST,AST (SGOT),True,41.0,U/L,< 40,,40.0,41.0,U/L,H,printed,False
+P010_2023,P010,B,clean,ALT,ALT (SGPT),True,35.0,U/L,< 40,,40.0,35.0,U/L,N,printed,False
+P010_2023,P010,B,clean,URIC,Uric Acid,True,5.6,mg/dL,3.4 - 7.0,3.4,7.0,5.6,mg/dL,N,printed,False
+P010_2023,P010,B,clean,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P010_2023,P010,B,clean,K,Potassium,True,4.2,mmol/L,3.5 - 5.1,3.5,5.1,4.2,mmol/L,N,printed,False
+P011_2023,P011,C,clean,GLU,FBG,False,121.0,mg/dL,70-99,70.0,99.0,121.0,mg/dL,H,printed,False
+P011_2023,P011,C,clean,CHOL,T-Chol,True,173.0,mg/dL,< 200,,200.0,173.0,mg/dL,N,printed,False
+P011_2023,P011,C,clean,HDL,HDL,True,68.0,mg/dL,> 50,50.0,,68.0,mg/dL,N,printed,False
+P011_2023,P011,C,clean,LDL,LDL,True,93.0,mg/dL,-,,,93.0,mg/dL,N,fallback,False
+P011_2023,P011,C,clean,TG,Trig,False,61.0,mg/dL,-,,,61.0,mg/dL,N,fallback,False
+P011_2023,P011,C,clean,BUN,BUN,True,16.0,mg/dL,7-20,7.0,20.0,16.0,mg/dL,N,printed,False
+P011_2023,P011,C,clean,CREA,Cr,True,0.88,mg/dL,0.60-1.10,0.6,1.1,0.88,mg/dL,N,printed,False
+P011_2023,P011,C,clean,EGFR,eGFR,True,84.0,mL/min/1.73m2,> 60,60.0,,84.0,mL/min/1.73m2,N,printed,False
+P011_2023,P011,C,clean,AST,SGOT,True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P011_2023,P011,C,clean,ALT,SGPT,True,31.0,U/L,< 40,,40.0,31.0,U/L,N,printed,False
+P011_2023,P011,C,clean,URIC,Uric,True,3.8,mg/dL,2.4-5.7,2.4,5.7,3.8,mg/dL,N,printed,False
+P011_2024,P011,C,skewed,GLU,FBG,False,124.0,mg/dL,-,,,124.0,mg/dL,H,fallback,False
+P011_2024,P011,C,skewed,HDL,HDL,True,69.0,mg/dL,> 50,50.0,,69.0,mg/dL,N,printed,False
+P011_2024,P011,C,skewed,LDL,LDL,True,114.0,mg/dL,-,,,114.0,mg/dL,N,fallback,False
+P011_2024,P011,C,skewed,TG,Trig,False,63.0,mg/dL,-,,,63.0,mg/dL,N,fallback,False
+P011_2024,P011,C,skewed,BUN,BUN,True,17.0,mg/dL,-,,,17.0,mg/dL,N,fallback,False
+P011_2024,P011,C,skewed,CREA,Cr,True,0.83,mg/dL,0.60-1.10,0.6,1.1,0.83,mg/dL,N,printed,False
+P011_2024,P011,C,skewed,EGFR,eGFR,True,90.0,mL/min/1.73m2,> 60,60.0,,90.0,mL/min/1.73m2,N,printed,False
+P011_2024,P011,C,skewed,AST,SGOT,True,31.0,U/L,< 40,,40.0,31.0,U/L,N,printed,False
+P011_2024,P011,C,skewed,ALT,SGPT,True,35.0,U/L,-,,,35.0,U/L,N,fallback,False
+P011_2024,P011,C,skewed,URIC,Uric,True,3.7,mg/dL,2.4-5.7,2.4,5.7,3.7,mg/dL,N,printed,False
+P011_2025,P011,C,skewed,GLU,FBG,False,128.0,mg/dL,70-99,70.0,99.0,128.0,mg/dL,H,printed,False
+P011_2025,P011,C,skewed,CHOL,T-Chol,True,183.0,mg/dL,< 200,,200.0,183.0,mg/dL,N,printed,False
+P011_2025,P011,C,skewed,LDL,LDL,True,110.0,mg/dL,< 130,,130.0,110.0,mg/dL,N,printed,False
+P011_2025,P011,C,skewed,BUN,BUN,True,18.0,mg/dL,-,,,18.0,mg/dL,N,fallback,False
+P011_2025,P011,C,skewed,CREA,Cr,True,0.95,mg/dL,-,,,0.95,mg/dL,N,fallback,False
+P011_2025,P011,C,skewed,EGFR,eGFR,True,76.0,mL/min/1.73m2,> 60,60.0,,76.0,mL/min/1.73m2,N,printed,False
+P011_2025,P011,C,skewed,AST,SGOT,True,34.0,U/L,-,,,34.0,U/L,N,fallback,False
+P011_2025,P011,C,skewed,ALT,SGPT,True,34.0,U/L,-,,,34.0,U/L,N,fallback,False
+P011_2025,P011,C,skewed,URIC,Uric,True,4.3,mg/dL,2.4-5.7,2.4,5.7,4.3,mg/dL,N,printed,False
+P012_2023,P012,D,clean,GLU,Glucose (fasting),True,4.1,mmol/L,3.9 - 5.5,3.9,5.5,73.874,mg/dL,N,printed,False
+P012_2023,P012,D,clean,HBA1C,HbA1c,True,5.3,%,4.0 - 5.6,4.0,5.6,5.3,%,N,printed,False
+P012_2023,P012,D,clean,CHOL,Cholesterol,True,4.89,mmol/L,< 5.17,,5.17,189.095,mg/dL,N,printed,False
+P012_2023,P012,D,clean,HDL,HDL-C,True,1.47,mmol/L,> 1.29,1.29,,56.845,mg/dL,N,printed,False
+P012_2023,P012,D,clean,LDL,LDL-C,True,2.81,mmol/L,< 3.36,,3.36,108.662,mg/dL,N,printed,False
+P012_2023,P012,D,clean,TG,Triglycerides,True,1.33,mmol/L,< 1.69,,1.69,117.803,mg/dL,N,printed,False
+P012_2023,P012,D,clean,CREA,Creatinine,True,87.0,umol/L,53 - 97,53.0,97.0,0.984,mg/dL,N,printed,False
+P012_2023,P012,D,clean,EGFR,eGFR,True,71.0,mL/min/1.73m2,> 60,60.0,,71.0,mL/min/1.73m2,N,printed,False
+P012_2023,P012,D,clean,AST,AST,True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P012_2023,P012,D,clean,ALT,ALT,True,33.0,U/L,< 40,,40.0,33.0,U/L,N,printed,False
+P012_2023,P012,D,clean,URIC,Uric acid,True,3.9,mg/dL,2.4 - 5.7,2.4,5.7,3.9,mg/dL,N,printed,False
+P012_2023,P012,D,clean,NA,Sodium,True,137.0,mmol/L,136 - 145,136.0,145.0,137.0,mmol/L,N,printed,False
+P012_2023,P012,D,clean,K,Potassium,True,4.2,mmol/L,3.5 - 5.1,3.5,5.1,4.2,mmol/L,N,printed,False
+P013_2024,P013,D,blurry,GLU,Glucose (fasting),True,4.2,mmol/L,3.9 - 5.5,3.9,5.5,75.676,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,HBA1C,HbA1c,True,5.0,%,4.0 - 5.6,4.0,5.6,5.0,%,N,printed,False
+P013_2024,P013,D,blurry,CHOL,Cholesterol,True,3.84,mmol/L,< 5.17,,5.17,148.492,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,HDL,HDL-C,True,1.36,mmol/L,> 1.29,1.29,,52.591,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,LDL,LDL-C,True,1.73,mmol/L,< 3.36,,3.36,66.899,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,TG,Triglycerides,True,1.66,mmol/L,< 1.69,,1.69,147.033,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,BUN,BUN,True,10.0,mg/dL,7 - 20,7.0,20.0,10.0,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,CREA,Creatinine,True,74.0,umol/L,53 - 97,53.0,97.0,0.837,mg/dL,N,printed,False
+P013_2024,P013,D,blurry,EGFR,eGFR,True,89.0,mL/min/1.73m2,> 60,60.0,,89.0,mL/min/1.73m2,N,printed,False
+P013_2024,P013,D,blurry,AST,AST,True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P013_2024,P013,D,blurry,ALT,ALT,True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P013_2024,P013,D,blurry,K,Potassium,True,4.3,mmol/L,3.5 - 5.1,3.5,5.1,4.3,mmol/L,N,printed,False
+P014_2023,P014,C,blurry,GLU,FBG,False,207.0,mg/dL,70-99,70.0,99.0,207.0,mg/dL,H,printed,False
+P014_2023,P014,C,blurry,CHOL,T-Chol,True,162.0,mg/dL,< 200,,200.0,162.0,mg/dL,N,printed,False
+P014_2023,P014,C,blurry,HDL,HDL,True,72.0,mg/dL,> 50,50.0,,72.0,mg/dL,N,printed,False
+P014_2023,P014,C,blurry,LDL,LDL,True,68.0,mg/dL,< 130,,130.0,68.0,mg/dL,N,printed,False
+P014_2023,P014,C,blurry,TG,Trig,False,109.0,mg/dL,< 150,,150.0,109.0,mg/dL,N,printed,False
+P014_2023,P014,C,blurry,BUN,BUN,True,12.0,mg/dL,7-20,7.0,20.0,12.0,mg/dL,N,printed,False
+P014_2023,P014,C,blurry,CREA,Cr,True,0.64,mg/dL,0.60-1.10,0.6,1.1,0.64,mg/dL,N,printed,False
+P014_2023,P014,C,blurry,EGFR,eGFR,True,107.0,mL/min/1.73m2,> 60,60.0,,107.0,mL/min/1.73m2,N,printed,False
+P014_2023,P014,C,blurry,AST,SGOT,True,19.0,U/L,< 40,,40.0,19.0,U/L,N,printed,False
+P014_2023,P014,C,blurry,ALT,SGPT,True,20.0,U/L,-,,,20.0,U/L,N,fallback,False
+P014_2023,P014,C,blurry,URIC,Uric,True,7.7,mg/dL,-,,,7.7,mg/dL,H,fallback,False
+P014_2024,P014,D,clean,GLU,Glucose (fasting),True,12.0,mmol/L,3.9 - 5.5,3.9,5.5,216.216,mg/dL,H,printed,False
+P014_2024,P014,D,clean,HBA1C,HbA1c,True,5.6,%,4.0 - 5.6,4.0,5.6,5.6,%,N,printed,False
+P014_2024,P014,D,clean,CHOL,Cholesterol,True,4.06,mmol/L,< 5.17,,5.17,156.999,mg/dL,N,printed,False
+P014_2024,P014,D,clean,HDL,HDL-C,True,1.78,mmol/L,> 1.29,1.29,,68.832,mg/dL,N,printed,False
+P014_2024,P014,D,clean,LDL,LDL-C,True,1.74,mmol/L,< 3.36,,3.36,67.285,mg/dL,N,printed,False
+P014_2024,P014,D,clean,TG,Triglycerides,True,1.17,mmol/L,< 1.69,,1.69,103.632,mg/dL,N,printed,False
+P014_2024,P014,D,clean,BUN,BUN,True,13.0,mg/dL,7 - 20,7.0,20.0,13.0,mg/dL,N,printed,False
+P014_2024,P014,D,clean,CREA,Creatinine,True,60.0,umol/L,53 - 97,53.0,97.0,0.679,mg/dL,N,printed,False
+P014_2024,P014,D,clean,EGFR,eGFR,True,105.0,mL/min/1.73m2,> 60,60.0,,105.0,mL/min/1.73m2,N,printed,False
+P014_2024,P014,D,clean,AST,AST,True,21.0,U/L,< 40,,40.0,21.0,U/L,N,printed,False
+P014_2024,P014,D,clean,ALT,ALT,True,20.0,U/L,< 40,,40.0,20.0,U/L,N,printed,False
+P014_2024,P014,D,clean,URIC,Uric acid,True,8.0,mg/dL,2.4 - 5.7,2.4,5.7,8.0,mg/dL,H,printed,False
+P014_2024,P014,D,clean,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P015_2023,P015,C,skewed,GLU,FBG,False,160.0,mg/dL,-,,,160.0,mg/dL,H,fallback,False
+P015_2023,P015,C,skewed,CHOL,T-Chol,True,183.0,mg/dL,-,,,183.0,mg/dL,N,fallback,False
+P015_2023,P015,C,skewed,HDL,HDL,True,55.0,mg/dL,> 40,40.0,,55.0,mg/dL,N,printed,False
+P015_2023,P015,C,skewed,LDL,LDL,True,113.0,mg/dL,< 130,,130.0,113.0,mg/dL,N,printed,False
+P015_2023,P015,C,skewed,TG,Trig,False,72.0,mg/dL,-,,,72.0,mg/dL,N,fallback,False
+P015_2023,P015,C,skewed,BUN,BUN,True,32.0,mg/dL,7-20,7.0,20.0,32.0,mg/dL,H,printed,False
+P015_2023,P015,C,skewed,CREA,Cr,True,1.93,mg/dL,0.70-1.30,0.7,1.3,1.93,mg/dL,H,printed,False
+P015_2023,P015,C,skewed,EGFR,eGFR,True,37.0,mL/min/1.73m2,-,,,37.0,mL/min/1.73m2,L,fallback,False
+P015_2023,P015,C,skewed,AST,SGOT,True,23.0,U/L,-,,,23.0,U/L,N,fallback,False
+P015_2023,P015,C,skewed,ALT,SGPT,True,34.0,U/L,-,,,34.0,U/L,N,fallback,False
+P015_2023,P015,C,skewed,URIC,Uric,True,4.3,mg/dL,3.4-7.0,3.4,7.0,4.3,mg/dL,N,printed,False
+P015_2024,P015,C,skewed,GLU,FBG,False,548.0,mg/dL,70-99,70.0,99.0,548.0,mg/dL,H,printed,True
+P015_2024,P015,C,skewed,CHOL,T-Chol,True,188.0,mg/dL,< 200,,200.0,188.0,mg/dL,N,printed,False
+P015_2024,P015,C,skewed,HDL,HDL,True,51.0,mg/dL,> 40,40.0,,51.0,mg/dL,N,printed,False
+P015_2024,P015,C,skewed,LDL,LDL,True,121.0,mg/dL,< 130,,130.0,121.0,mg/dL,N,printed,False
+P015_2024,P015,C,skewed,TG,Trig,False,79.0,mg/dL,-,,,79.0,mg/dL,N,fallback,False
+P015_2024,P015,C,skewed,BUN,BUN,True,34.0,mg/dL,-,,,34.0,mg/dL,H,fallback,False
+P015_2024,P015,C,skewed,CREA,Cr,True,1.95,mg/dL,0.70-1.30,0.7,1.3,1.95,mg/dL,H,printed,False
+P015_2024,P015,C,skewed,EGFR,eGFR,True,37.0,mL/min/1.73m2,-,,,37.0,mL/min/1.73m2,L,fallback,False
+P015_2024,P015,C,skewed,AST,SGOT,True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P015_2024,P015,C,skewed,ALT,SGPT,True,33.0,U/L,< 40,,40.0,33.0,U/L,N,printed,False
+P015_2024,P015,C,skewed,URIC,Uric,True,4.3,mg/dL,3.4-7.0,3.4,7.0,4.3,mg/dL,N,printed,False
+P016_2023,P016,D,clean,GLU,Glucose (fasting),True,4.4,mmol/L,3.9 - 5.5,3.9,5.5,79.279,mg/dL,N,printed,False
+P016_2023,P016,D,clean,HBA1C,HbA1c,True,4.7,%,4.0 - 5.6,4.0,5.6,4.7,%,N,printed,False
+P016_2023,P016,D,clean,CHOL,Cholesterol,True,4.41,mmol/L,< 5.17,,5.17,170.534,mg/dL,N,printed,False
+P016_2023,P016,D,clean,HDL,HDL-C,True,1.51,mmol/L,> 1.29,1.29,,58.391,mg/dL,N,printed,False
+P016_2023,P016,D,clean,LDL,LDL-C,True,2.13,mmol/L,< 3.36,,3.36,82.367,mg/dL,N,printed,False
+P016_2023,P016,D,clean,TG,Triglycerides,True,1.69,mmol/L,< 1.69,,1.69,149.69,mg/dL,N,printed,False
+P016_2023,P016,D,clean,CREA,Creatinine,True,65.0,umol/L,53 - 97,53.0,97.0,0.735,mg/dL,N,printed,False
+P016_2023,P016,D,clean,EGFR,eGFR,True,114.0,mL/min/1.73m2,> 60,60.0,,114.0,mL/min/1.73m2,N,printed,False
+P016_2023,P016,D,clean,ALT,ALT,True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P016_2023,P016,D,clean,URIC,Uric acid,True,7.9,mg/dL,2.4 - 5.7,2.4,5.7,7.9,mg/dL,H,printed,False
+P016_2023,P016,D,clean,NA,Sodium,True,141.0,mmol/L,136 - 145,136.0,145.0,141.0,mmol/L,N,printed,False
+P016_2023,P016,D,clean,K,Potassium,True,4.3,mmol/L,3.5 - 5.1,3.5,5.1,4.3,mmol/L,N,printed,False
+P016_2024,P016,D,skewed,GLU,Glucose (fasting),True,4.5,mmol/L,3.9 - 5.5,3.9,5.5,81.081,mg/dL,N,printed,False
+P016_2024,P016,D,skewed,HBA1C,HbA1c,True,4.7,%,4.0 - 5.6,4.0,5.6,4.7,%,N,printed,False
+P016_2024,P016,D,skewed,CHOL,Cholesterol,True,4.48,mmol/L,< 5.17,,5.17,173.241,mg/dL,N,printed,False
+P016_2024,P016,D,skewed,HDL,HDL-C,True,1.44,mmol/L,> 1.29,1.29,,55.684,mg/dL,N,printed,False
+P016_2024,P016,D,skewed,LDL,LDL-C,True,2.21,mmol/L,< 3.36,,3.36,85.46,mg/dL,N,printed,False
+P016_2024,P016,D,skewed,TG,Triglycerides,True,1.81,mmol/L,< 1.69,,1.69,160.319,mg/dL,H,printed,False
+P016_2024,P016,D,skewed,BUN,BUN,True,18.0,mg/dL,7 - 20,7.0,20.0,18.0,mg/dL,N,printed,False
+P016_2024,P016,D,skewed,CREA,Creatinine,True,63.0,umol/L,53 - 97,53.0,97.0,0.713,mg/dL,N,printed,False
+P016_2024,P016,D,skewed,EGFR,eGFR,True,117.0,mL/min/1.73m2,> 60,60.0,,117.0,mL/min/1.73m2,N,printed,False
+P016_2024,P016,D,skewed,AST,AST,True,27.0,U/L,< 40,,40.0,27.0,U/L,N,printed,False
+P016_2024,P016,D,skewed,ALT,ALT,True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P016_2024,P016,D,skewed,URIC,Uric acid,True,9.1,mg/dL,2.4 - 5.7,2.4,5.7,9.1,mg/dL,H,printed,False
+P016_2024,P016,D,skewed,NA,Sodium,True,142.0,mmol/L,136 - 145,136.0,145.0,142.0,mmol/L,N,printed,False
+P016_2024,P016,D,skewed,K,Potassium,True,4.0,mmol/L,3.5 - 5.1,3.5,5.1,4.0,mmol/L,N,printed,False
+P016_2025,P016,D,skewed,GLU,Glucose (fasting),True,4.9,mmol/L,3.9 - 5.5,3.9,5.5,88.288,mg/dL,N,printed,False
+P016_2025,P016,D,skewed,HBA1C,HbA1c,True,5.0,%,4.0 - 5.6,4.0,5.6,5.0,%,N,printed,False
+P016_2025,P016,D,skewed,CHOL,Cholesterol,True,4.85,mmol/L,< 5.17,,5.17,187.548,mg/dL,N,printed,False
+P016_2025,P016,D,skewed,HDL,HDL-C,True,1.48,mmol/L,> 1.29,1.29,,57.231,mg/dL,N,printed,False
+P016_2025,P016,D,skewed,LDL,LDL-C,True,2.55,mmol/L,< 3.36,,3.36,98.608,mg/dL,N,printed,False
+P016_2025,P016,D,skewed,TG,Triglycerides,True,1.79,mmol/L,< 1.69,,1.69,158.547,mg/dL,H,printed,False
+P016_2025,P016,D,skewed,BUN,BUN,True,18.0,mg/dL,7 - 20,7.0,20.0,18.0,mg/dL,N,printed,False
+P016_2025,P016,D,skewed,CREA,Creatinine,True,73.0,umol/L,53 - 97,53.0,97.0,0.826,mg/dL,N,printed,False
+P016_2025,P016,D,skewed,EGFR,eGFR,True,97.0,mL/min/1.73m2,> 60,60.0,,97.0,mL/min/1.73m2,N,printed,False
+P016_2025,P016,D,skewed,AST,AST,True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P016_2025,P016,D,skewed,ALT,ALT,True,31.0,U/L,< 40,,40.0,31.0,U/L,N,printed,False
+P016_2025,P016,D,skewed,URIC,Uric acid,True,9.0,mg/dL,2.4 - 5.7,2.4,5.7,9.0,mg/dL,H,printed,False
+P016_2025,P016,D,skewed,NA,Sodium,True,140.0,mmol/L,136 - 145,136.0,145.0,140.0,mmol/L,N,printed,False
+P016_2025,P016,D,skewed,K,Potassium,True,3.5,mmol/L,3.5 - 5.1,3.5,5.1,3.5,mmol/L,N,printed,False
+P017_2023,P017,A,clean,GLU,น้ำตาลในเลือด (FBS),True,97.0,mg/dL,70-99,70.0,99.0,97.0,mg/dL,N,printed,False
+P017_2023,P017,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,5.2,%,4.0-5.6,4.0,5.6,5.2,%,N,printed,False
+P017_2023,P017,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,164.0,mg/dL,< 200,,200.0,164.0,mg/dL,N,printed,False
+P017_2023,P017,A,clean,HDL,ไขมันดี (HDL),True,71.0,mg/dL,> 50,50.0,,71.0,mg/dL,N,printed,False
+P017_2023,P017,A,clean,LDL,ไขมันเลว (LDL),True,80.0,mg/dL,< 130,,130.0,80.0,mg/dL,N,printed,False
+P017_2023,P017,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,67.0,mg/dL,< 150,,150.0,67.0,mg/dL,N,printed,False
+P017_2023,P017,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,12.0,mg/dL,7-20,7.0,20.0,12.0,mg/dL,N,printed,False
+P017_2023,P017,A,clean,CREA,ครีเอตินิน (Cr),True,0.76,mg/dL,0.60-1.10,0.6,1.1,0.76,mg/dL,N,printed,False
+P017_2023,P017,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,92.0,mL/min/1.73m2,> 60,60.0,,92.0,mL/min/1.73m2,N,printed,False
+P017_2023,P017,A,clean,AST,เอนไซม์ตับ AST (AST),True,28.0,U/L,< 40,,40.0,28.0,U/L,N,printed,False
+P017_2023,P017,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,37.0,U/L,< 40,,40.0,37.0,U/L,N,printed,False
+P017_2023,P017,A,clean,URIC,กรดยูริก (Uric acid),True,4.2,mg/dL,2.4-5.7,2.4,5.7,4.2,mg/dL,N,printed,False
+P017_2023,P017,A,clean,NA,โซเดียม (Na),True,138.0,mmol/L,136-145,136.0,145.0,138.0,mmol/L,N,printed,False
+P017_2023,P017,A,clean,K,โพแทสเซียม (K),True,4.5,mmol/L,3.5-5.1,3.5,5.1,4.5,mmol/L,N,printed,False
+P017_2024,P017,A,clean,GLU,น้ำตาลในเลือด (FBS),True,92.0,mg/dL,70-99,70.0,99.0,92.0,mg/dL,N,printed,False
+P017_2024,P017,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,5.1,%,4.0-5.6,4.0,5.6,5.1,%,N,printed,False
+P017_2024,P017,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,142.0,mg/dL,< 200,,200.0,142.0,mg/dL,N,printed,False
+P017_2024,P017,A,clean,HDL,ไขมันดี (HDL),True,73.0,mg/dL,> 50,50.0,,73.0,mg/dL,N,printed,False
+P017_2024,P017,A,clean,LDL,ไขมันเลว (LDL),True,55.0,mg/dL,< 130,,130.0,55.0,mg/dL,N,printed,False
+P017_2024,P017,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,67.0,mg/dL,< 150,,150.0,67.0,mg/dL,N,printed,False
+P017_2024,P017,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,10.0,mg/dL,7-20,7.0,20.0,10.0,mg/dL,N,printed,False
+P017_2024,P017,A,clean,CREA,ครีเอตินิน (Cr),True,0.73,mg/dL,0.60-1.10,0.6,1.1,0.73,mg/dL,N,printed,False
+P017_2024,P017,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,95.0,mL/min/1.73m2,> 60,60.0,,95.0,mL/min/1.73m2,N,printed,False
+P017_2024,P017,A,clean,AST,เอนไซม์ตับ AST (AST),True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P017_2024,P017,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,36.0,U/L,< 40,,40.0,36.0,U/L,N,printed,False
+P017_2024,P017,A,clean,NA,โซเดียม (Na),True,135.0,mmol/L,136-145,136.0,145.0,135.0,mmol/L,L,printed,False
+P017_2025,P017,B,clean,GLU,Fasting Plasma Glucose,True,83.0,mg/dL,70 - 99,70.0,99.0,83.0,mg/dL,N,printed,False
+P017_2025,P017,B,clean,HBA1C,Hemoglobin A1c,True,4.4,%,4.0 - 5.6,4.0,5.6,4.4,%,N,printed,False
+P017_2025,P017,B,clean,CHOL,Total Cholesterol,True,126.0,mg/dL,< 200,,200.0,126.0,mg/dL,N,printed,False
+P017_2025,P017,B,clean,HDL,HDL Cholesterol,True,86.0,mg/dL,> 50,50.0,,86.0,mg/dL,N,printed,False
+P017_2025,P017,B,clean,LDL,LDL Cholesterol,True,40.0,mg/dL,< 130,,130.0,40.0,mg/dL,N,printed,False
+P017_2025,P017,B,clean,TG,Triglyceride,True,58.0,mg/dL,< 150,,150.0,58.0,mg/dL,N,printed,False
+P017_2025,P017,B,clean,BUN,Blood Urea Nitrogen,True,10.0,mg/dL,7 - 20,7.0,20.0,10.0,mg/dL,N,printed,False
+P017_2025,P017,B,clean,CREA,Creatinine,True,0.67,mg/dL,0.60 - 1.10,0.6,1.1,0.67,mg/dL,N,printed,False
+P017_2025,P017,B,clean,EGFR,eGFR (CKD-EPI 2021),True,101.0,mL/min/1.73m2,> 60,60.0,,101.0,mL/min/1.73m2,N,printed,False
+P017_2025,P017,B,clean,AST,AST (SGOT),True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P017_2025,P017,B,clean,ALT,ALT (SGPT),True,32.0,U/L,< 40,,40.0,32.0,U/L,N,printed,False
+P017_2025,P017,B,clean,URIC,Uric Acid,True,3.8,mg/dL,2.4 - 5.7,2.4,5.7,3.8,mg/dL,N,printed,False
+P017_2025,P017,B,clean,K,Potassium,True,4.3,mmol/L,3.5 - 5.1,3.5,5.1,4.3,mmol/L,N,printed,False
+P018_2023,P018,E,blurry,GLU,Glucose,True,98.0,mg/dL,70-99,70.0,99.0,98.0,mg/dL,N,printed,False
+P018_2023,P018,E,blurry,HBA1C,HbA1c,True,5.0,%,4.0-5.6,4.0,5.6,5.0,%,N,printed,False
+P018_2023,P018,E,blurry,CHOL,Cholesterol,True,272.0,mg/dL,< 200,,200.0,272.0,mg/dL,H,printed,False
+P018_2023,P018,E,blurry,HDL,HDL Cholesterol,True,45.0,mg/dL,> 50,50.0,,45.0,mg/dL,L,printed,False
+P018_2023,P018,E,blurry,LDL,LDL Cholesterol,True,194.0,mg/dL,< 130,,130.0,194.0,mg/dL,H,printed,False
+P018_2023,P018,E,blurry,TG,Triglyceride,True,160.0,mg/dL,< 150,,150.0,160.0,mg/dL,H,printed,False
+P018_2023,P018,E,blurry,BUN,BUN,True,11.0,mg/dL,7-20,7.0,20.0,11.0,mg/dL,N,printed,False
+P018_2023,P018,E,blurry,CREA,Creatinine,True,0.58,mg/dL,0.60-1.10,0.6,1.1,0.58,mg/dL,L,printed,False
+P018_2023,P018,E,blurry,EGFR,eGFR,True,98.0,mL/min/1.73m2,> 60,60.0,,98.0,mL/min/1.73m2,N,printed,False
+P018_2023,P018,E,blurry,AST,SGOT,True,31.0,U/L,< 40,,40.0,31.0,U/L,N,printed,False
+P018_2023,P018,E,blurry,ALT,SGPT,True,27.0,U/L,< 40,,40.0,27.0,U/L,N,printed,False
+P018_2023,P018,E,blurry,URIC,Uric Acid,True,5.1,mg/dL,2.4-5.7,2.4,5.7,5.1,mg/dL,N,printed,False
+P018_2023,P018,E,blurry,NA,Sodium,True,141.0,mmol/L,136-145,136.0,145.0,141.0,mmol/L,N,printed,False
+P018_2023,P018,E,blurry,K,Potassium,True,6.7,mmol/L,3.5-5.1,3.5,5.1,6.7,mmol/L,H,printed,True
+P018_2024,P018,A,clean,GLU,น้ำตาลในเลือด (FBS),True,93.0,mg/dL,70-99,70.0,99.0,93.0,mg/dL,N,printed,False
+P018_2024,P018,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,5.2,%,4.0-5.6,4.0,5.6,5.2,%,N,printed,False
+P018_2024,P018,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,264.0,mg/dL,< 200,,200.0,264.0,mg/dL,H,printed,False
+P018_2024,P018,A,clean,HDL,ไขมันดี (HDL),True,39.0,mg/dL,> 50,50.0,,39.0,mg/dL,L,printed,False
+P018_2024,P018,A,clean,LDL,ไขมันเลว (LDL),True,190.0,mg/dL,< 130,,130.0,190.0,mg/dL,H,printed,False
+P018_2024,P018,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,175.0,mg/dL,< 150,,150.0,175.0,mg/dL,H,printed,False
+P018_2024,P018,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,10.0,mg/dL,7-20,7.0,20.0,10.0,mg/dL,N,printed,False
+P018_2024,P018,A,clean,CREA,ครีเอตินิน (Cr),True,0.67,mg/dL,0.60-1.10,0.6,1.1,0.67,mg/dL,N,printed,False
+P018_2024,P018,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,95.0,mL/min/1.73m2,> 60,60.0,,95.0,mL/min/1.73m2,N,printed,False
+P018_2024,P018,A,clean,AST,เอนไซม์ตับ AST (AST),True,30.0,U/L,< 40,,40.0,30.0,U/L,N,printed,False
+P018_2024,P018,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P018_2024,P018,A,clean,URIC,กรดยูริก (Uric acid),True,5.6,mg/dL,2.4-5.7,2.4,5.7,5.6,mg/dL,N,printed,False
+P018_2024,P018,A,clean,NA,โซเดียม (Na),True,117.0,mmol/L,136-145,136.0,145.0,117.0,mmol/L,L,printed,True
+P018_2024,P018,A,clean,K,โพแทสเซียม (K),True,4.3,mmol/L,3.5-5.1,3.5,5.1,4.3,mmol/L,N,printed,False
+P019_2024,P019,A,blurry,GLU,น้ำตาลในเลือด (FBS),True,90.0,mg/dL,70-99,70.0,99.0,90.0,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,HBA1C,น้ำตาลสะสม (HbA1c),True,4.7,%,4.0-5.6,4.0,5.6,4.7,%,N,printed,False
+P019_2024,P019,A,blurry,CHOL,คอเลสเตอรอลรวม (Chol),True,188.0,mg/dL,< 200,,200.0,188.0,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,HDL,ไขมันดี (HDL),True,42.0,mg/dL,> 40,40.0,,42.0,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,LDL,ไขมันเลว (LDL),True,130.0,mg/dL,< 130,,130.0,130.0,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,TG,ไตรกลีเซอไรด์ (TG),True,78.0,mg/dL,< 150,,150.0,78.0,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,BUN,ยูเรียไนโตรเจน (BUN),True,14.0,mg/dL,7-20,7.0,20.0,14.0,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,CREA,ครีเอตินิน (Cr),True,1.08,mg/dL,0.70-1.30,0.7,1.3,1.08,mg/dL,N,printed,False
+P019_2024,P019,A,blurry,EGFR,อัตราการกรองของไต (eGFR),True,77.0,mL/min/1.73m2,> 60,60.0,,77.0,mL/min/1.73m2,N,printed,False
+P019_2024,P019,A,blurry,AST,เอนไซม์ตับ AST (AST),True,49.0,U/L,< 40,,40.0,49.0,U/L,H,printed,False
+P019_2024,P019,A,blurry,ALT,เอนไซม์ตับ ALT (ALT),True,58.0,U/L,< 40,,40.0,58.0,U/L,H,printed,False
+P019_2024,P019,A,blurry,URIC,กรดยูริก (Uric acid),True,7.1,mg/dL,3.4-7.0,3.4,7.0,7.1,mg/dL,H,printed,False
+P019_2024,P019,A,blurry,NA,โซเดียม (Na),True,136.0,mmol/L,136-145,136.0,145.0,136.0,mmol/L,N,printed,False
+P019_2024,P019,A,blurry,K,โพแทสเซียม (K),True,4.2,mmol/L,3.5-5.1,3.5,5.1,4.2,mmol/L,N,printed,False
+P019_2025,P019,C,clean,GLU,FBG,False,95.0,mg/dL,-,,,95.0,mg/dL,N,fallback,False
+P019_2025,P019,C,clean,CHOL,T-Chol,True,185.0,mg/dL,< 200,,200.0,185.0,mg/dL,N,printed,False
+P019_2025,P019,C,clean,HDL,HDL,True,35.0,mg/dL,-,,,35.0,mg/dL,L,fallback,False
+P019_2025,P019,C,clean,LDL,LDL,True,133.0,mg/dL,< 130,,130.0,133.0,mg/dL,H,printed,False
+P019_2025,P019,C,clean,TG,Trig,False,85.0,mg/dL,-,,,85.0,mg/dL,N,fallback,False
+P019_2025,P019,C,clean,BUN,BUN,True,15.0,mg/dL,7-20,7.0,20.0,15.0,mg/dL,N,printed,False
+P019_2025,P019,C,clean,CREA,Cr,True,1.14,mg/dL,0.70-1.30,0.7,1.3,1.14,mg/dL,N,printed,False
+P019_2025,P019,C,clean,EGFR,eGFR,True,72.0,mL/min/1.73m2,> 60,60.0,,72.0,mL/min/1.73m2,N,printed,False
+P019_2025,P019,C,clean,AST,SGOT,True,58.0,U/L,< 40,,40.0,58.0,U/L,H,printed,False
+P019_2025,P019,C,clean,ALT,SGPT,True,63.0,U/L,< 40,,40.0,63.0,U/L,H,printed,False
+P019_2025,P019,C,clean,URIC,Uric,True,7.1,mg/dL,3.4-7.0,3.4,7.0,7.1,mg/dL,H,printed,False
+P020_2023,P020,B,clean,GLU,Fasting Plasma Glucose,True,96.0,mg/dL,70 - 99,70.0,99.0,96.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,HBA1C,Hemoglobin A1c,True,5.5,%,4.0 - 5.6,4.0,5.6,5.5,%,N,printed,False
+P020_2023,P020,B,clean,CHOL,Total Cholesterol,True,155.0,mg/dL,< 200,,200.0,155.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,HDL,HDL Cholesterol,True,67.0,mg/dL,> 50,50.0,,67.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,LDL,LDL Cholesterol,True,67.0,mg/dL,< 130,,130.0,67.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,TG,Triglyceride,True,105.0,mg/dL,< 150,,150.0,105.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,BUN,Blood Urea Nitrogen,True,11.0,mg/dL,7 - 20,7.0,20.0,11.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,CREA,Creatinine,True,0.59,mg/dL,0.60 - 1.10,0.6,1.1,0.59,mg/dL,L,printed,False
+P020_2023,P020,B,clean,EGFR,eGFR (CKD-EPI 2021),True,112.0,mL/min/1.73m2,> 60,60.0,,112.0,mL/min/1.73m2,N,printed,False
+P020_2023,P020,B,clean,AST,AST (SGOT),True,19.0,U/L,< 40,,40.0,19.0,U/L,N,printed,False
+P020_2023,P020,B,clean,ALT,ALT (SGPT),True,17.0,U/L,< 40,,40.0,17.0,U/L,N,printed,False
+P020_2023,P020,B,clean,URIC,Uric Acid,True,5.0,mg/dL,2.4 - 5.7,2.4,5.7,5.0,mg/dL,N,printed,False
+P020_2023,P020,B,clean,NA,Sodium,True,138.0,mmol/L,136 - 145,136.0,145.0,138.0,mmol/L,N,printed,False
+P020_2023,P020,B,clean,K,Potassium,True,4.4,mmol/L,3.5 - 5.1,3.5,5.1,4.4,mmol/L,N,printed,False
+P020_2024,P020,E,clean,GLU,Glucose,True,89.0,mg/dL,70-99,70.0,99.0,89.0,mg/dL,N,printed,False
+P020_2024,P020,E,clean,HBA1C,HbA1c,True,4.8,%,4.0-5.6,4.0,5.6,4.8,%,N,printed,False
+P020_2024,P020,E,clean,CHOL,Cholesterol,True,169.0,mg/dL,< 200,,200.0,169.0,mg/dL,N,printed,False
+P020_2024,P020,E,clean,HDL,HDL Cholesterol,True,64.0,mg/dL,> 50,50.0,,64.0,mg/dL,N,printed,False
+P020_2024,P020,E,clean,LDL,LDL Cholesterol,True,85.0,mg/dL,< 130,,130.0,85.0,mg/dL,N,printed,False
+P020_2024,P020,E,clean,TG,Triglyceride,True,98.0,mg/dL,< 150,,150.0,98.0,mg/dL,N,printed,False
+P020_2024,P020,E,clean,BUN,BUN,True,10.0,mg/dL,7-20,7.0,20.0,10.0,mg/dL,N,printed,False
+P020_2024,P020,E,clean,CREA,Creatinine,True,0.55,mg/dL,0.60-1.10,0.6,1.1,0.55,mg/dL,L,printed,False
+P020_2024,P020,E,clean,EGFR,eGFR,True,113.0,mL/min/1.73m2,> 60,60.0,,113.0,mL/min/1.73m2,N,printed,False
+P020_2024,P020,E,clean,AST,SGOT,True,17.0,U/L,< 40,,40.0,17.0,U/L,N,printed,False
+P020_2024,P020,E,clean,ALT,SGPT,True,16.0,U/L,< 40,,40.0,16.0,U/L,N,printed,False
+P020_2024,P020,E,clean,URIC,Uric Acid,True,4.6,mg/dL,2.4-5.7,2.4,5.7,4.6,mg/dL,N,printed,False
+P020_2024,P020,E,clean,NA,Sodium,True,138.0,mmol/L,136-145,136.0,145.0,138.0,mmol/L,N,printed,False
+P020_2024,P020,E,clean,K,Potassium,True,4.7,mmol/L,3.5-5.1,3.5,5.1,4.7,mmol/L,N,printed,False
+P020_2025,P020,E,blurry,GLU,Glucose,True,81.0,mg/dL,70-99,70.0,99.0,81.0,mg/dL,N,printed,False
+P020_2025,P020,E,blurry,HBA1C,HbA1c,True,4.8,%,4.0-5.6,4.0,5.6,4.8,%,N,printed,False
+P020_2025,P020,E,blurry,CHOL,Cholesterol,True,159.0,mg/dL,< 200,,200.0,159.0,mg/dL,N,printed,False
+P020_2025,P020,E,blurry,HDL,HDL Cholesterol,True,72.0,mg/dL,> 50,50.0,,72.0,mg/dL,N,printed,False
+P020_2025,P020,E,blurry,LDL,LDL Cholesterol,True,69.0,mg/dL,< 130,,130.0,69.0,mg/dL,N,printed,False
+P020_2025,P020,E,blurry,TG,Triglyceride,True,88.0,mg/dL,< 150,,150.0,88.0,mg/dL,N,printed,False
+P020_2025,P020,E,blurry,CREA,Creatinine,True,0.56,mg/dL,0.60-1.10,0.6,1.1,0.56,mg/dL,L,printed,False
+P020_2025,P020,E,blurry,EGFR,eGFR,True,112.0,mL/min/1.73m2,> 60,60.0,,112.0,mL/min/1.73m2,N,printed,False
+P020_2025,P020,E,blurry,AST,SGOT,True,17.0,U/L,< 40,,40.0,17.0,U/L,N,printed,False
+P020_2025,P020,E,blurry,URIC,Uric Acid,True,4.1,mg/dL,2.4-5.7,2.4,5.7,4.1,mg/dL,N,printed,False
+P020_2025,P020,E,blurry,NA,Sodium,True,138.0,mmol/L,136-145,136.0,145.0,138.0,mmol/L,N,printed,False
+P020_2025,P020,E,blurry,K,Potassium,True,4.5,mmol/L,3.5-5.1,3.5,5.1,4.5,mmol/L,N,printed,False
+P021_2023,P021,C,clean,GLU,FBG,False,121.0,mg/dL,-,,,121.0,mg/dL,H,fallback,False
+P021_2023,P021,C,clean,CHOL,T-Chol,True,168.0,mg/dL,-,,,168.0,mg/dL,N,fallback,False
+P021_2023,P021,C,clean,HDL,HDL,True,70.0,mg/dL,> 40,40.0,,70.0,mg/dL,N,printed,False
+P021_2023,P021,C,clean,LDL,LDL,True,77.0,mg/dL,-,,,77.0,mg/dL,N,fallback,False
+P021_2023,P021,C,clean,TG,Trig,False,109.0,mg/dL,-,,,109.0,mg/dL,N,fallback,False
+P021_2023,P021,C,clean,BUN,BUN,True,12.0,mg/dL,-,,,12.0,mg/dL,N,fallback,False
+P021_2023,P021,C,clean,CREA,Cr,True,1.04,mg/dL,0.70-1.30,0.7,1.3,1.04,mg/dL,N,printed,False
+P021_2023,P021,C,clean,EGFR,eGFR,True,83.0,mL/min/1.73m2,> 60,60.0,,83.0,mL/min/1.73m2,N,printed,False
+P021_2023,P021,C,clean,AST,SGOT,True,38.0,U/L,< 40,,40.0,38.0,U/L,N,printed,False
+P021_2023,P021,C,clean,ALT,SGPT,True,48.0,U/L,< 40,,40.0,48.0,U/L,H,printed,False
+P021_2023,P021,C,clean,URIC,Uric,True,4.2,mg/dL,3.4-7.0,3.4,7.0,4.2,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,GLU,Glucose,True,121.0,mg/dL,70-99,70.0,99.0,121.0,mg/dL,H,printed,False
+P021_2024,P021,E,skewed,HBA1C,HbA1c,True,6.2,%,4.0-5.6,4.0,5.6,6.2,%,H,printed,False
+P021_2024,P021,E,skewed,CHOL,Cholesterol,True,179.0,mg/dL,< 200,,200.0,179.0,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,HDL,HDL Cholesterol,True,65.0,mg/dL,> 40,40.0,,65.0,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,LDL,LDL Cholesterol,True,92.0,mg/dL,< 130,,130.0,92.0,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,TG,Triglyceride,True,108.0,mg/dL,< 150,,150.0,108.0,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,BUN,BUN,True,13.0,mg/dL,7-20,7.0,20.0,13.0,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,CREA,Creatinine,True,0.97,mg/dL,0.70-1.30,0.7,1.3,0.97,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,EGFR,eGFR,True,89.0,mL/min/1.73m2,> 60,60.0,,89.0,mL/min/1.73m2,N,printed,False
+P021_2024,P021,E,skewed,AST,SGOT,True,40.0,U/L,< 40,,40.0,40.0,U/L,N,printed,False
+P021_2024,P021,E,skewed,ALT,SGPT,True,51.0,U/L,< 40,,40.0,51.0,U/L,H,printed,False
+P021_2024,P021,E,skewed,URIC,Uric Acid,True,4.4,mg/dL,3.4-7.0,3.4,7.0,4.4,mg/dL,N,printed,False
+P021_2024,P021,E,skewed,NA,Sodium,True,142.0,mmol/L,136-145,136.0,145.0,142.0,mmol/L,N,printed,False
+P021_2024,P021,E,skewed,K,Potassium,True,3.9,mmol/L,3.5-5.1,3.5,5.1,3.9,mmol/L,N,printed,False
+P021_2025,P021,E,clean,GLU,Glucose,True,128.0,mg/dL,70-99,70.0,99.0,128.0,mg/dL,H,printed,False
+P021_2025,P021,E,clean,HBA1C,HbA1c,True,6.7,%,4.0-5.6,4.0,5.6,6.7,%,H,printed,False
+P021_2025,P021,E,clean,CHOL,Cholesterol,True,211.0,mg/dL,< 200,,200.0,211.0,mg/dL,H,printed,False
+P021_2025,P021,E,clean,HDL,HDL Cholesterol,True,58.0,mg/dL,> 40,40.0,,58.0,mg/dL,N,printed,False
+P021_2025,P021,E,clean,LDL,LDL Cholesterol,True,125.0,mg/dL,< 130,,130.0,125.0,mg/dL,N,printed,False
+P021_2025,P021,E,clean,BUN,BUN,True,14.0,mg/dL,7-20,7.0,20.0,14.0,mg/dL,N,printed,False
+P021_2025,P021,E,clean,CREA,Creatinine,True,1.08,mg/dL,0.70-1.30,0.7,1.3,1.08,mg/dL,N,printed,False
+P021_2025,P021,E,clean,EGFR,eGFR,True,78.0,mL/min/1.73m2,> 60,60.0,,78.0,mL/min/1.73m2,N,printed,False
+P021_2025,P021,E,clean,AST,SGOT,True,41.0,U/L,< 40,,40.0,41.0,U/L,H,printed,False
+P021_2025,P021,E,clean,ALT,SGPT,True,53.0,U/L,< 40,,40.0,53.0,U/L,H,printed,False
+P021_2025,P021,E,clean,URIC,Uric Acid,True,4.3,mg/dL,3.4-7.0,3.4,7.0,4.3,mg/dL,N,printed,False
+P021_2025,P021,E,clean,NA,Sodium,True,142.0,mmol/L,136-145,136.0,145.0,142.0,mmol/L,N,printed,False
+P021_2025,P021,E,clean,K,Potassium,True,4.1,mmol/L,3.5-5.1,3.5,5.1,4.1,mmol/L,N,printed,False
+P022_2023,P022,B,blurry,GLU,Fasting Plasma Glucose,True,84.0,mg/dL,70 - 99,70.0,99.0,84.0,mg/dL,N,printed,False
+P022_2023,P022,B,blurry,HBA1C,Hemoglobin A1c,True,5.2,%,4.0 - 5.6,4.0,5.6,5.2,%,N,printed,False
+P022_2023,P022,B,blurry,CHOL,Total Cholesterol,True,200.0,mg/dL,< 200,,200.0,200.0,mg/dL,N,printed,False
+P022_2023,P022,B,blurry,HDL,HDL Cholesterol,True,41.0,mg/dL,> 40,40.0,,41.0,mg/dL,N,printed,False
+P022_2023,P022,B,blurry,LDL,LDL Cholesterol,True,143.0,mg/dL,< 130,,130.0,143.0,mg/dL,H,printed,False
+P022_2023,P022,B,blurry,TG,Triglyceride,True,84.0,mg/dL,< 150,,150.0,84.0,mg/dL,N,printed,False
+P022_2023,P022,B,blurry,BUN,Blood Urea Nitrogen,True,9.0,mg/dL,7 - 20,7.0,20.0,9.0,mg/dL,N,printed,False
+P022_2023,P022,B,blurry,CREA,Creatinine,True,1.01,mg/dL,0.70 - 1.30,0.7,1.3,1.01,mg/dL,N,printed,False
+P022_2023,P022,B,blurry,EGFR,eGFR (CKD-EPI 2021),True,94.0,mL/min/1.73m2,> 60,60.0,,94.0,mL/min/1.73m2,N,printed,False
+P022_2023,P022,B,blurry,AST,AST (SGOT),True,41.0,U/L,< 40,,40.0,41.0,U/L,H,printed,False
+P022_2023,P022,B,blurry,ALT,ALT (SGPT),True,74.0,U/L,< 40,,40.0,74.0,U/L,H,printed,False
+P022_2023,P022,B,blurry,URIC,Uric Acid,True,7.4,mg/dL,3.4 - 7.0,3.4,7.0,7.4,mg/dL,H,printed,False
+P022_2023,P022,B,blurry,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P022_2023,P022,B,blurry,K,Potassium,True,4.1,mmol/L,3.5 - 5.1,3.5,5.1,4.1,mmol/L,N,printed,False
+P022_2024,P022,B,clean,GLU,Fasting Plasma Glucose,True,82.0,mg/dL,70 - 99,70.0,99.0,82.0,mg/dL,N,printed,False
+P022_2024,P022,B,clean,HBA1C,Hemoglobin A1c,True,5.4,%,4.0 - 5.6,4.0,5.6,5.4,%,N,printed,False
+P022_2024,P022,B,clean,CHOL,Total Cholesterol,True,187.0,mg/dL,< 200,,200.0,187.0,mg/dL,N,printed,False
+P022_2024,P022,B,clean,HDL,HDL Cholesterol,True,41.0,mg/dL,> 40,40.0,,41.0,mg/dL,N,printed,False
+P022_2024,P022,B,clean,LDL,LDL Cholesterol,True,130.0,mg/dL,< 130,,130.0,130.0,mg/dL,N,printed,False
+P022_2024,P022,B,clean,TG,Triglyceride,True,80.0,mg/dL,< 150,,150.0,80.0,mg/dL,N,printed,False
+P022_2024,P022,B,clean,BUN,Blood Urea Nitrogen,True,10.0,mg/dL,7 - 20,7.0,20.0,10.0,mg/dL,N,printed,False
+P022_2024,P022,B,clean,CREA,Creatinine,True,1.02,mg/dL,0.70 - 1.30,0.7,1.3,1.02,mg/dL,N,printed,False
+P022_2024,P022,B,clean,EGFR,eGFR (CKD-EPI 2021),True,92.0,mL/min/1.73m2,> 60,60.0,,92.0,mL/min/1.73m2,N,printed,False
+P022_2024,P022,B,clean,AST,AST (SGOT),True,42.0,U/L,< 40,,40.0,42.0,U/L,H,printed,False
+P022_2024,P022,B,clean,ALT,ALT (SGPT),True,68.0,U/L,< 40,,40.0,68.0,U/L,H,printed,False
+P022_2024,P022,B,clean,URIC,Uric Acid,True,7.6,mg/dL,3.4 - 7.0,3.4,7.0,7.6,mg/dL,H,printed,False
+P022_2024,P022,B,clean,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P022_2024,P022,B,clean,K,Potassium,True,4.1,mmol/L,3.5 - 5.1,3.5,5.1,4.1,mmol/L,N,printed,False
+P023_2023,P023,A,skewed,GLU,น้ำตาลในเลือด (FBS),True,84.0,mg/dL,70-99,70.0,99.0,84.0,mg/dL,N,printed,False
+P023_2023,P023,A,skewed,HBA1C,น้ำตาลสะสม (HbA1c),True,5.3,%,4.0-5.6,4.0,5.6,5.3,%,N,printed,False
+P023_2023,P023,A,skewed,HDL,ไขมันดี (HDL),True,45.0,mg/dL,> 40,40.0,,45.0,mg/dL,N,printed,False
+P023_2023,P023,A,skewed,TG,ไตรกลีเซอไรด์ (TG),True,132.0,mg/dL,< 150,,150.0,132.0,mg/dL,N,printed,False
+P023_2023,P023,A,skewed,BUN,ยูเรียไนโตรเจน (BUN),True,17.0,mg/dL,7-20,7.0,20.0,17.0,mg/dL,N,printed,False
+P023_2023,P023,A,skewed,CREA,ครีเอตินิน (Cr),True,0.98,mg/dL,0.70-1.30,0.7,1.3,0.98,mg/dL,N,printed,False
+P023_2023,P023,A,skewed,EGFR,อัตราการกรองของไต (eGFR),True,100.0,mL/min/1.73m2,> 60,60.0,,100.0,mL/min/1.73m2,N,printed,False
+P023_2023,P023,A,skewed,AST,เอนไซม์ตับ AST (AST),True,25.0,U/L,< 40,,40.0,25.0,U/L,N,printed,False
+P023_2023,P023,A,skewed,ALT,เอนไซม์ตับ ALT (ALT),True,34.0,U/L,< 40,,40.0,34.0,U/L,N,printed,False
+P023_2023,P023,A,skewed,URIC,กรดยูริก (Uric acid),True,8.4,mg/dL,3.4-7.0,3.4,7.0,8.4,mg/dL,H,printed,False
+P023_2023,P023,A,skewed,NA,โซเดียม (Na),True,143.0,mmol/L,136-145,136.0,145.0,143.0,mmol/L,N,printed,False
+P023_2023,P023,A,skewed,K,โพแทสเซียม (K),True,3.7,mmol/L,3.5-5.1,3.5,5.1,3.7,mmol/L,N,printed,False
+P024_2023,P024,B,clean,GLU,Fasting Plasma Glucose,True,76.0,mg/dL,70 - 99,70.0,99.0,76.0,mg/dL,N,printed,False
+P024_2023,P024,B,clean,HBA1C,Hemoglobin A1c,True,5.4,%,4.0 - 5.6,4.0,5.6,5.4,%,N,printed,False
+P024_2023,P024,B,clean,CHOL,Total Cholesterol,True,194.0,mg/dL,< 200,,200.0,194.0,mg/dL,N,printed,False
+P024_2023,P024,B,clean,HDL,HDL Cholesterol,True,68.0,mg/dL,> 50,50.0,,68.0,mg/dL,N,printed,False
+P024_2023,P024,B,clean,LDL,LDL Cholesterol,True,107.0,mg/dL,< 130,,130.0,107.0,mg/dL,N,printed,False
+P024_2023,P024,B,clean,TG,Triglyceride,True,96.0,mg/dL,< 150,,150.0,96.0,mg/dL,N,printed,False
+P024_2023,P024,B,clean,BUN,Blood Urea Nitrogen,True,14.0,mg/dL,7 - 20,7.0,20.0,14.0,mg/dL,N,printed,False
+P024_2023,P024,B,clean,CREA,Creatinine,True,0.84,mg/dL,0.60 - 1.10,0.6,1.1,0.84,mg/dL,N,printed,False
+P024_2023,P024,B,clean,EGFR,eGFR (CKD-EPI 2021),True,95.0,mL/min/1.73m2,> 60,60.0,,95.0,mL/min/1.73m2,N,printed,False
+P024_2023,P024,B,clean,AST,AST (SGOT),True,20.0,U/L,< 40,,40.0,20.0,U/L,N,printed,False
+P024_2023,P024,B,clean,ALT,ALT (SGPT),True,25.0,U/L,< 40,,40.0,25.0,U/L,N,printed,False
+P024_2023,P024,B,clean,URIC,Uric Acid,True,4.1,mg/dL,2.4 - 5.7,2.4,5.7,4.1,mg/dL,N,printed,False
+P024_2023,P024,B,clean,NA,Sodium,True,142.0,mmol/L,136 - 145,136.0,145.0,142.0,mmol/L,N,printed,False
+P024_2023,P024,B,clean,K,Potassium,True,4.1,mmol/L,3.5 - 5.1,3.5,5.1,4.1,mmol/L,N,printed,False
+P025_2024,P025,E,skewed,GLU,Glucose,True,93.0,mg/dL,70-99,70.0,99.0,93.0,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,HBA1C,HbA1c,True,5.0,%,4.0-5.6,4.0,5.6,5.0,%,N,printed,False
+P025_2024,P025,E,skewed,CHOL,Cholesterol,True,159.0,mg/dL,< 200,,200.0,159.0,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,HDL,HDL Cholesterol,True,60.0,mg/dL,> 40,40.0,,60.0,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,LDL,LDL Cholesterol,True,67.0,mg/dL,< 130,,130.0,67.0,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,TG,Triglyceride,True,157.0,mg/dL,< 150,,150.0,157.0,mg/dL,H,printed,False
+P025_2024,P025,E,skewed,BUN,BUN,True,7.0,mg/dL,7-20,7.0,20.0,7.0,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,CREA,Creatinine,True,0.97,mg/dL,0.70-1.30,0.7,1.3,0.97,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,EGFR,eGFR,True,85.0,mL/min/1.73m2,> 60,60.0,,85.0,mL/min/1.73m2,N,printed,False
+P025_2024,P025,E,skewed,AST,SGOT,True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P025_2024,P025,E,skewed,ALT,SGPT,True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P025_2024,P025,E,skewed,URIC,Uric Acid,True,5.5,mg/dL,3.4-7.0,3.4,7.0,5.5,mg/dL,N,printed,False
+P025_2024,P025,E,skewed,NA,Sodium,True,137.0,mmol/L,136-145,136.0,145.0,137.0,mmol/L,N,printed,False
+P025_2024,P025,E,skewed,K,Potassium,True,4.8,mmol/L,3.5-5.1,3.5,5.1,4.8,mmol/L,N,printed,False
+P025_2025,P025,D,clean,GLU,Glucose (fasting),True,4.6,mmol/L,3.9 - 5.5,3.9,5.5,82.883,mg/dL,N,printed,False
+P025_2025,P025,D,clean,HBA1C,HbA1c,True,4.7,%,4.0 - 5.6,4.0,5.6,4.7,%,N,printed,False
+P025_2025,P025,D,clean,CHOL,Cholesterol,True,4.12,mmol/L,< 5.17,,5.17,159.319,mg/dL,N,printed,False
+P025_2025,P025,D,clean,HDL,HDL-C,True,1.71,mmol/L,> 1.03,1.03,,66.125,mg/dL,N,printed,False
+P025_2025,P025,D,clean,LDL,LDL-C,True,1.61,mmol/L,< 3.36,,3.36,62.258,mg/dL,N,printed,False
+P025_2025,P025,D,clean,TG,Triglycerides,True,1.73,mmol/L,< 1.69,,1.69,153.233,mg/dL,H,printed,False
+P025_2025,P025,D,clean,BUN,BUN,True,6.0,mg/dL,7 - 20,7.0,20.0,6.0,mg/dL,L,printed,False
+P025_2025,P025,D,clean,CREA,Creatinine,True,85.0,umol/L,62 - 115,62.0,115.0,0.962,mg/dL,N,printed,False
+P025_2025,P025,D,clean,EGFR,eGFR,True,85.0,mL/min/1.73m2,> 60,60.0,,85.0,mL/min/1.73m2,N,printed,False
+P025_2025,P025,D,clean,ALT,ALT,True,27.0,U/L,< 40,,40.0,27.0,U/L,N,printed,False
+P025_2025,P025,D,clean,URIC,Uric acid,True,5.3,mg/dL,3.4 - 7.0,3.4,7.0,5.3,mg/dL,N,printed,False
+P025_2025,P025,D,clean,NA,Sodium,True,139.0,mmol/L,136 - 145,136.0,145.0,139.0,mmol/L,N,printed,False
+P025_2025,P025,D,clean,K,Potassium,True,5.1,mmol/L,3.5 - 5.1,3.5,5.1,5.1,mmol/L,N,printed,False
+P026_2023,P026,B,blurry,GLU,Fasting Plasma Glucose,True,204.0,mg/dL,70 - 99,70.0,99.0,204.0,mg/dL,H,printed,False
+P026_2023,P026,B,blurry,HBA1C,Hemoglobin A1c,True,7.5,%,4.0 - 5.6,4.0,5.6,7.5,%,H,printed,False
+P026_2023,P026,B,blurry,CHOL,Total Cholesterol,True,264.0,mg/dL,< 200,,200.0,264.0,mg/dL,H,printed,False
+P026_2023,P026,B,blurry,HDL,HDL Cholesterol,True,53.0,mg/dL,> 40,40.0,,53.0,mg/dL,N,printed,False
+P026_2023,P026,B,blurry,LDL,LDL Cholesterol,True,158.0,mg/dL,< 130,,130.0,158.0,mg/dL,H,printed,False
+P026_2023,P026,B,blurry,TG,Triglyceride,True,261.0,mg/dL,< 150,,150.0,261.0,mg/dL,H,printed,False
+P026_2023,P026,B,blurry,BUN,Blood Urea Nitrogen,True,13.0,mg/dL,7 - 20,7.0,20.0,13.0,mg/dL,N,printed,False
+P026_2023,P026,B,blurry,CREA,Creatinine,True,1.03,mg/dL,0.70 - 1.30,0.7,1.3,1.03,mg/dL,N,printed,False
+P026_2023,P026,B,blurry,EGFR,eGFR (CKD-EPI 2021),True,83.0,mL/min/1.73m2,> 60,60.0,,83.0,mL/min/1.73m2,N,printed,False
+P026_2023,P026,B,blurry,ALT,ALT (SGPT),True,21.0,U/L,< 40,,40.0,21.0,U/L,N,printed,False
+P026_2023,P026,B,blurry,URIC,Uric Acid,True,5.6,mg/dL,3.4 - 7.0,3.4,7.0,5.6,mg/dL,N,printed,False
+P026_2023,P026,B,blurry,K,Potassium,True,4.2,mmol/L,3.5 - 5.1,3.5,5.1,4.2,mmol/L,N,printed,False
+P026_2024,P026,B,clean,GLU,Fasting Plasma Glucose,True,206.0,mg/dL,70 - 99,70.0,99.0,206.0,mg/dL,H,printed,False
+P026_2024,P026,B,clean,HBA1C,Hemoglobin A1c,True,7.6,%,4.0 - 5.6,4.0,5.6,7.6,%,H,printed,False
+P026_2024,P026,B,clean,CHOL,Total Cholesterol,True,296.0,mg/dL,< 200,,200.0,296.0,mg/dL,H,printed,False
+P026_2024,P026,B,clean,LDL,LDL Cholesterol,True,193.0,mg/dL,< 130,,130.0,193.0,mg/dL,H,printed,False
+P026_2024,P026,B,clean,TG,Triglyceride,True,273.0,mg/dL,< 150,,150.0,273.0,mg/dL,H,printed,False
+P026_2024,P026,B,clean,BUN,Blood Urea Nitrogen,True,14.0,mg/dL,7 - 20,7.0,20.0,14.0,mg/dL,N,printed,False
+P026_2024,P026,B,clean,CREA,Creatinine,True,1.17,mg/dL,0.70 - 1.30,0.7,1.3,1.17,mg/dL,N,printed,False
+P026_2024,P026,B,clean,EGFR,eGFR (CKD-EPI 2021),True,71.0,mL/min/1.73m2,> 60,60.0,,71.0,mL/min/1.73m2,N,printed,False
+P026_2024,P026,B,clean,ALT,ALT (SGPT),True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P026_2024,P026,B,clean,URIC,Uric Acid,True,6.1,mg/dL,3.4 - 7.0,3.4,7.0,6.1,mg/dL,N,printed,False
+P026_2024,P026,B,clean,NA,Sodium,True,144.0,mmol/L,136 - 145,136.0,145.0,144.0,mmol/L,N,printed,False
+P026_2024,P026,B,clean,K,Potassium,True,4.5,mmol/L,3.5 - 5.1,3.5,5.1,4.5,mmol/L,N,printed,False
+P026_2025,P026,D,clean,GLU,Glucose (fasting),True,11.0,mmol/L,3.9 - 5.5,3.9,5.5,198.198,mg/dL,H,printed,False
+P026_2025,P026,D,clean,HBA1C,HbA1c,True,8.3,%,4.0 - 5.6,4.0,5.6,8.3,%,H,printed,False
+P026_2025,P026,D,clean,CHOL,Cholesterol,True,7.63,mmol/L,< 5.17,,5.17,295.05,mg/dL,H,printed,False
+P026_2025,P026,D,clean,HDL,HDL-C,True,1.23,mmol/L,> 1.03,1.03,,47.564,mg/dL,N,printed,False
+P026_2025,P026,D,clean,LDL,LDL-C,True,4.88,mmol/L,< 3.36,,3.36,188.708,mg/dL,H,printed,False
+P026_2025,P026,D,clean,TG,Triglycerides,True,3.34,mmol/L,< 1.69,,1.69,295.837,mg/dL,H,printed,False
+P026_2025,P026,D,clean,BUN,BUN,True,13.0,mg/dL,7 - 20,7.0,20.0,13.0,mg/dL,N,printed,False
+P026_2025,P026,D,clean,CREA,Creatinine,True,107.0,umol/L,62 - 115,62.0,115.0,1.21,mg/dL,N,printed,False
+P026_2025,P026,D,clean,EGFR,eGFR,True,68.0,mL/min/1.73m2,> 60,60.0,,68.0,mL/min/1.73m2,N,printed,False
+P026_2025,P026,D,clean,AST,AST,True,32.0,U/L,< 40,,40.0,32.0,U/L,N,printed,False
+P026_2025,P026,D,clean,ALT,ALT,True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P026_2025,P026,D,clean,URIC,Uric acid,True,5.9,mg/dL,3.4 - 7.0,3.4,7.0,5.9,mg/dL,N,printed,False
+P026_2025,P026,D,clean,NA,Sodium,True,143.0,mmol/L,136 - 145,136.0,145.0,143.0,mmol/L,N,printed,False
+P026_2025,P026,D,clean,K,Potassium,True,4.5,mmol/L,3.5 - 5.1,3.5,5.1,4.5,mmol/L,N,printed,False
+P027_2023,P027,A,blurry,GLU,น้ำตาลในเลือด (FBS),True,87.0,mg/dL,70-99,70.0,99.0,87.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,HBA1C,น้ำตาลสะสม (HbA1c),True,5.1,%,4.0-5.6,4.0,5.6,5.1,%,N,printed,False
+P027_2023,P027,A,blurry,CHOL,คอเลสเตอรอลรวม (Chol),True,183.0,mg/dL,< 200,,200.0,183.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,HDL,ไขมันดี (HDL),True,40.0,mg/dL,> 40,40.0,,40.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,LDL,ไขมันเลว (LDL),True,127.0,mg/dL,< 130,,130.0,127.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,TG,ไตรกลีเซอไรด์ (TG),True,81.0,mg/dL,< 150,,150.0,81.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,BUN,ยูเรียไนโตรเจน (BUN),True,16.0,mg/dL,7-20,7.0,20.0,16.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,CREA,ครีเอตินิน (Cr),True,0.89,mg/dL,0.70-1.30,0.7,1.3,0.89,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,EGFR,อัตราการกรองของไต (eGFR),True,96.0,mL/min/1.73m2,> 60,60.0,,96.0,mL/min/1.73m2,N,printed,False
+P027_2023,P027,A,blurry,AST,เอนไซม์ตับ AST (AST),True,23.0,U/L,< 40,,40.0,23.0,U/L,N,printed,False
+P027_2023,P027,A,blurry,ALT,เอนไซม์ตับ ALT (ALT),True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P027_2023,P027,A,blurry,URIC,กรดยูริก (Uric acid),True,6.0,mg/dL,3.4-7.0,3.4,7.0,6.0,mg/dL,N,printed,False
+P027_2023,P027,A,blurry,NA,โซเดียม (Na),True,142.0,mmol/L,136-145,136.0,145.0,142.0,mmol/L,N,printed,False
+P027_2024,P027,A,blurry,GLU,น้ำตาลในเลือด (FBS),True,89.0,mg/dL,70-99,70.0,99.0,89.0,mg/dL,N,printed,False
+P027_2024,P027,A,blurry,HBA1C,น้ำตาลสะสม (HbA1c),True,5.1,%,4.0-5.6,4.0,5.6,5.1,%,N,printed,False
+P027_2024,P027,A,blurry,CHOL,คอเลสเตอรอลรวม (Chol),True,193.0,mg/dL,< 200,,200.0,193.0,mg/dL,N,printed,False
+P027_2024,P027,A,blurry,HDL,ไขมันดี (HDL),True,37.0,mg/dL,> 40,40.0,,37.0,mg/dL,L,printed,False
+P027_2024,P027,A,blurry,LDL,ไขมันเลว (LDL),True,139.0,mg/dL,< 130,,130.0,139.0,mg/dL,H,printed,False
+P027_2024,P027,A,blurry,TG,ไตรกลีเซอไรด์ (TG),True,82.0,mg/dL,< 150,,150.0,82.0,mg/dL,N,printed,False
+P027_2024,P027,A,blurry,CREA,ครีเอตินิน (Cr),True,0.89,mg/dL,0.70-1.30,0.7,1.3,0.89,mg/dL,N,printed,False
+P027_2024,P027,A,blurry,EGFR,อัตราการกรองของไต (eGFR),True,95.0,mL/min/1.73m2,> 60,60.0,,95.0,mL/min/1.73m2,N,printed,False
+P027_2024,P027,A,blurry,AST,เอนไซม์ตับ AST (AST),True,21.0,U/L,< 40,,40.0,21.0,U/L,N,printed,False
+P027_2024,P027,A,blurry,ALT,เอนไซม์ตับ ALT (ALT),True,29.0,U/L,< 40,,40.0,29.0,U/L,N,printed,False
+P027_2024,P027,A,blurry,URIC,กรดยูริก (Uric acid),True,6.2,mg/dL,3.4-7.0,3.4,7.0,6.2,mg/dL,N,printed,False
+P027_2024,P027,A,blurry,NA,โซเดียม (Na),True,140.0,mmol/L,136-145,136.0,145.0,140.0,mmol/L,N,printed,False
+P027_2024,P027,A,blurry,K,โพแทสเซียม (K),True,4.5,mmol/L,3.5-5.1,3.5,5.1,4.5,mmol/L,N,printed,False
+P028_2024,P028,C,skewed,GLU,FBG,False,90.0,mg/dL,-,,,90.0,mg/dL,N,fallback,False
+P028_2024,P028,C,skewed,CHOL,T-Chol,True,189.0,mg/dL,< 200,,200.0,189.0,mg/dL,N,printed,False
+P028_2024,P028,C,skewed,HDL,HDL,True,57.0,mg/dL,> 50,50.0,,57.0,mg/dL,N,printed,False
+P028_2024,P028,C,skewed,LDL,LDL,True,115.0,mg/dL,-,,,115.0,mg/dL,N,fallback,False
+P028_2024,P028,C,skewed,TG,Trig,False,87.0,mg/dL,< 150,,150.0,87.0,mg/dL,N,printed,False
+P028_2024,P028,C,skewed,CREA,Cr,True,0.73,mg/dL,-,,,0.73,mg/dL,N,fallback,False
+P028_2024,P028,C,skewed,EGFR,eGFR,True,98.0,mL/min/1.73m2,> 60,60.0,,98.0,mL/min/1.73m2,N,printed,False
+P028_2024,P028,C,skewed,AST,SGOT,True,20.0,U/L,-,,,20.0,U/L,N,fallback,False
+P028_2024,P028,C,skewed,ALT,SGPT,True,17.0,U/L,< 40,,40.0,17.0,U/L,N,printed,False
+P028_2024,P028,C,skewed,URIC,Uric,True,3.5,mg/dL,2.4-5.7,2.4,5.7,3.5,mg/dL,N,printed,False
+P029_2023,P029,A,clean,GLU,น้ำตาลในเลือด (FBS),True,119.0,mg/dL,70-99,70.0,99.0,119.0,mg/dL,H,printed,False
+P029_2023,P029,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,5.6,%,4.0-5.6,4.0,5.6,5.6,%,N,printed,False
+P029_2023,P029,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,180.0,mg/dL,< 200,,200.0,180.0,mg/dL,N,printed,False
+P029_2023,P029,A,clean,HDL,ไขมันดี (HDL),True,54.0,mg/dL,> 50,50.0,,54.0,mg/dL,N,printed,False
+P029_2023,P029,A,clean,LDL,ไขมันเลว (LDL),True,113.0,mg/dL,< 130,,130.0,113.0,mg/dL,N,printed,False
+P029_2023,P029,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,63.0,mg/dL,< 150,,150.0,63.0,mg/dL,N,printed,False
+P029_2023,P029,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,16.0,mg/dL,7-20,7.0,20.0,16.0,mg/dL,N,printed,False
+P029_2023,P029,A,clean,CREA,ครีเอตินิน (Cr),True,0.69,mg/dL,0.60-1.10,0.6,1.1,0.69,mg/dL,N,printed,False
+P029_2023,P029,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,117.0,mL/min/1.73m2,> 60,60.0,,117.0,mL/min/1.73m2,N,printed,False
+P029_2023,P029,A,clean,AST,เอนไซม์ตับ AST (AST),True,31.0,U/L,< 40,,40.0,31.0,U/L,N,printed,False
+P029_2023,P029,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,24.0,U/L,< 40,,40.0,24.0,U/L,N,printed,False
+P029_2023,P029,A,clean,URIC,กรดยูริก (Uric acid),True,5.2,mg/dL,2.4-5.7,2.4,5.7,5.2,mg/dL,N,printed,False
+P029_2023,P029,A,clean,NA,โซเดียม (Na),True,139.0,mmol/L,136-145,136.0,145.0,139.0,mmol/L,N,printed,False
+P029_2023,P029,A,clean,K,โพแทสเซียม (K),True,4.0,mmol/L,3.5-5.1,3.5,5.1,4.0,mmol/L,N,printed,False
+P030_2023,P030,A,clean,GLU,น้ำตาลในเลือด (FBS),True,35.0,mg/dL,70-99,70.0,99.0,35.0,mg/dL,L,printed,True
+P030_2023,P030,A,clean,HBA1C,น้ำตาลสะสม (HbA1c),True,4.8,%,4.0-5.6,4.0,5.6,4.8,%,N,printed,False
+P030_2023,P030,A,clean,CHOL,คอเลสเตอรอลรวม (Chol),True,151.0,mg/dL,< 200,,200.0,151.0,mg/dL,N,printed,False
+P030_2023,P030,A,clean,HDL,ไขมันดี (HDL),True,64.0,mg/dL,> 50,50.0,,64.0,mg/dL,N,printed,False
+P030_2023,P030,A,clean,LDL,ไขมันเลว (LDL),True,69.0,mg/dL,< 130,,130.0,69.0,mg/dL,N,printed,False
+P030_2023,P030,A,clean,TG,ไตรกลีเซอไรด์ (TG),True,92.0,mg/dL,< 150,,150.0,92.0,mg/dL,N,printed,False
+P030_2023,P030,A,clean,BUN,ยูเรียไนโตรเจน (BUN),True,13.0,mg/dL,7-20,7.0,20.0,13.0,mg/dL,N,printed,False
+P030_2023,P030,A,clean,CREA,ครีเอตินิน (Cr),True,0.78,mg/dL,0.60-1.10,0.6,1.1,0.78,mg/dL,N,printed,False
+P030_2023,P030,A,clean,EGFR,อัตราการกรองของไต (eGFR),True,90.0,mL/min/1.73m2,> 60,60.0,,90.0,mL/min/1.73m2,N,printed,False
+P030_2023,P030,A,clean,AST,เอนไซม์ตับ AST (AST),True,25.0,U/L,< 40,,40.0,25.0,U/L,N,printed,False
+P030_2023,P030,A,clean,ALT,เอนไซม์ตับ ALT (ALT),True,43.0,U/L,< 40,,40.0,43.0,U/L,H,printed,False
+P030_2023,P030,A,clean,URIC,กรดยูริก (Uric acid),True,3.8,mg/dL,2.4-5.7,2.4,5.7,3.8,mg/dL,N,printed,False
+P030_2023,P030,A,clean,NA,โซเดียม (Na),True,142.0,mmol/L,136-145,136.0,145.0,142.0,mmol/L,N,printed,False
+P030_2023,P030,A,clean,K,โพแทสเซียม (K),True,4.6,mmol/L,3.5-5.1,3.5,5.1,4.6,mmol/L,N,printed,False
+P030_2024,P030,A,skewed,GLU,น้ำตาลในเลือด (FBS),True,81.0,mg/dL,70-99,70.0,99.0,81.0,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,HBA1C,น้ำตาลสะสม (HbA1c),True,4.7,%,4.0-5.6,4.0,5.6,4.7,%,N,printed,False
+P030_2024,P030,A,skewed,CHOL,คอเลสเตอรอลรวม (Chol),True,140.0,mg/dL,< 200,,200.0,140.0,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,HDL,ไขมันดี (HDL),True,71.0,mg/dL,> 50,50.0,,71.0,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,LDL,ไขมันเลว (LDL),True,52.0,mg/dL,< 130,,130.0,52.0,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,TG,ไตรกลีเซอไรด์ (TG),True,86.0,mg/dL,< 150,,150.0,86.0,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,CREA,ครีเอตินิน (Cr),True,0.74,mg/dL,0.60-1.10,0.6,1.1,0.74,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,EGFR,อัตราการกรองของไต (eGFR),True,94.0,mL/min/1.73m2,> 60,60.0,,94.0,mL/min/1.73m2,N,printed,False
+P030_2024,P030,A,skewed,AST,เอนไซม์ตับ AST (AST),True,25.0,U/L,< 40,,40.0,25.0,U/L,N,printed,False
+P030_2024,P030,A,skewed,URIC,กรดยูริก (Uric acid),True,3.2,mg/dL,2.4-5.7,2.4,5.7,3.2,mg/dL,N,printed,False
+P030_2024,P030,A,skewed,NA,โซเดียม (Na),True,141.0,mmol/L,136-145,136.0,145.0,141.0,mmol/L,N,printed,False
+P030_2024,P030,A,skewed,K,โพแทสเซียม (K),True,4.4,mmol/L,3.5-5.1,3.5,5.1,4.4,mmol/L,N,printed,False
+P030_2025,P030,D,clean,GLU,Glucose (fasting),True,4.5,mmol/L,3.9 - 5.5,3.9,5.5,81.081,mg/dL,N,printed,False
+P030_2025,P030,D,clean,HBA1C,HbA1c,True,4.4,%,4.0 - 5.6,4.0,5.6,4.4,%,N,printed,False
+P030_2025,P030,D,clean,CHOL,Cholesterol,True,3.49,mmol/L,< 5.17,,5.17,134.957,mg/dL,N,printed,False
+P030_2025,P030,D,clean,HDL,HDL-C,True,1.95,mmol/L,> 1.29,1.29,,75.406,mg/dL,N,printed,False
+P030_2025,P030,D,clean,LDL,LDL-C,True,1.11,mmol/L,< 3.36,,3.36,42.923,mg/dL,N,printed,False
+P030_2025,P030,D,clean,TG,Triglycerides,True,0.96,mmol/L,< 1.69,,1.69,85.031,mg/dL,N,printed,False
+P030_2025,P030,D,clean,BUN,BUN,True,11.0,mg/dL,7 - 20,7.0,20.0,11.0,mg/dL,N,printed,False
+P030_2025,P030,D,clean,CREA,Creatinine,True,59.0,umol/L,53 - 97,53.0,97.0,0.667,mg/dL,N,printed,False
+P030_2025,P030,D,clean,EGFR,eGFR,True,101.0,mL/min/1.73m2,> 60,60.0,,101.0,mL/min/1.73m2,N,printed,False
+P030_2025,P030,D,clean,AST,AST,True,22.0,U/L,< 40,,40.0,22.0,U/L,N,printed,False
+P030_2025,P030,D,clean,ALT,ALT,True,39.0,U/L,< 40,,40.0,39.0,U/L,N,printed,False
+P030_2025,P030,D,clean,URIC,Uric acid,True,3.3,mg/dL,2.4 - 5.7,2.4,5.7,3.3,mg/dL,N,printed,False
+P030_2025,P030,D,clean,NA,Sodium,True,141.0,mmol/L,136 - 145,136.0,145.0,141.0,mmol/L,N,printed,False
+P030_2025,P030,D,clean,K,Potassium,True,4.6,mmol/L,3.5 - 5.1,3.5,5.1,4.6,mmol/L,N,printed,False
