@@ -1,0 +1,22 @@
+﻿version,report_id,template,quality,code,gt_raw_name,gt_value,gt_unit,gt_flag,pred_code,pred_value,pred_unit,pred_flag,pred_issues,error_type
+v1,P015_2023,C,skewed,LDL,LDL,113.0,mg/dL,N,LDL,113.0,mg/dL,H,,flag
+v1,P019_2024,A,blurry,LDL,ไขมันเลว (LDL),130.0,mg/dL,N,LDL,130.0,mg/dL,H,,flag
+v2,P001_2024,C,skewed,GLU,FBG,143.0,mg/dL,H,,143.0,mg/dL,,unknown_name,name_mapping
+v2,P001_2024,C,skewed,TG,Trig,100.0,mg/dL,N,,100.0,mg/dL,,unknown_name,name_mapping
+v2,P011_2023,C,clean,GLU,FBG,121.0,mg/dL,H,,121.0,mg/dL,,unknown_name,name_mapping
+v2,P011_2023,C,clean,TG,Trig,61.0,mg/dL,N,,61.0,mg/dL,,unknown_name,name_mapping
+v2,P011_2024,C,skewed,GLU,FBG,124.0,mg/dL,H,,124.0,mg/dL,,unknown_name,name_mapping
+v2,P011_2024,C,skewed,TG,Trig,63.0,mg/dL,N,,63.0,mg/dL,,unknown_name,name_mapping
+v2,P011_2025,C,skewed,GLU,FBG,128.0,mg/dL,H,,128.0,mg/dL,,unknown_name,name_mapping
+v2,P014_2023,C,blurry,GLU,FBG,207.0,mg/dL,H,,207.0,mg/dL,,unknown_name,name_mapping
+v2,P014_2023,C,blurry,TG,Trig,109.0,mg/dL,N,,109.0,mg/dL,,unknown_name,name_mapping
+v2,P015_2023,C,skewed,GLU,FBG,160.0,mg/dL,H,,160.0,mg/dL,,unknown_name,name_mapping
+v2,P015_2023,C,skewed,TG,Trig,72.0,mg/dL,N,,72.0,mg/dL,,unknown_name,name_mapping
+v2,P015_2024,C,skewed,GLU,FBG,548.0,mg/dL,H,,548.0,mg/dL,,unknown_name,name_mapping
+v2,P015_2024,C,skewed,TG,Trig,79.0,mg/dL,N,,79.0,mg/dL,,unknown_name,name_mapping
+v2,P019_2025,C,clean,GLU,FBG,95.0,mg/dL,N,,95.0,mg/dL,,unknown_name,name_mapping
+v2,P019_2025,C,clean,TG,Trig,85.0,mg/dL,N,,85.0,mg/dL,,unknown_name,name_mapping
+v2,P021_2023,C,clean,GLU,FBG,121.0,mg/dL,H,,121.0,mg/dL,,unknown_name,name_mapping
+v2,P021_2023,C,clean,TG,Trig,109.0,mg/dL,N,,109.0,mg/dL,,unknown_name,name_mapping
+v2,P028_2024,C,skewed,GLU,FBG,90.0,mg/dL,N,,90.0,mg/dL,,unknown_name,name_mapping
+v2,P028_2024,C,skewed,TG,Trig,87.0,mg/dL,N,,87.0,mg/dL,,unknown_name,name_mapping

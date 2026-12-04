@@ -1,0 +1,642 @@
+{
+ "version": "v3",
+ "reports": [
+  {
+   "report_id": "P015_2023",
+   "is_lab_report": true,
+   "report_date": "2023-12-20",
+   "patient_age": 68,
+   "patient_sex": "M",
+   "tests": [
+    {
+     "raw_name": "FBG",
+     "code": "GLU",
+     "value": 160.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "ref_low": 70.0,
+     "ref_high": 99.0,
+     "ref_source": "fallback",
+     "canonical_value": 160.0,
+     "canonical_unit": "mg/dL",
+     "flag": "H",
+     "critical": false,
+     "issues": [],
+     "provenance": [
+      "agent จับคู่ชื่อ 'FBG' → GLU (FBG คือ Fasting Blood Glucose ตรงกับรหัส GLU)"
+     ]
+    },
+    {
+     "raw_name": "T-Chol",
+     "code": "CHOL",
+     "value": 183.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "ref_low": null,
+     "ref_high": 200.0,
+     "ref_source": "fallback",
+     "canonical_value": 183.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "HDL",
+     "code": "HDL",
+     "value": 55.0,
+     "unit": "mg/dL",
+     "ref_text": "> 40",
+     "ref_low": 40.0,
+     "ref_high": null,
+     "ref_source": "printed",
+     "canonical_value": 55.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "LDL",
+     "code": "LDL",
+     "value": 113.0,
+     "unit": "mg/dL",
+     "ref_text": "< 130",
+     "ref_low": null,
+     "ref_high": 130.0,
+     "ref_source": "printed",
+     "canonical_value": 113.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "Trig",
+     "code": "TG",
+     "value": 72.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "ref_low": null,
+     "ref_high": 150.0,
+     "ref_source": "fallback",
+     "canonical_value": 72.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": [
+      "agent จับคู่ชื่อ 'Trig' → TG (Trig คือ Triglyceride ตรงกับรหัส TG)"
+     ]
+    },
+    {
+     "raw_name": "BUN",
+     "code": "BUN",
+     "value": 32.0,
+     "unit": "mg/dL",
+     "ref_text": "7-20",
+     "ref_low": 7.0,
+     "ref_high": 20.0,
+     "ref_source": "printed",
+     "canonical_value": 32.0,
+     "canonical_unit": "mg/dL",
+     "flag": "H",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "Cr",
+     "code": "CREA",
+     "value": 1.93,
+     "unit": "mg/dL",
+     "ref_text": "0.70-1.30",
+     "ref_low": 0.7,
+     "ref_high": 1.3,
+     "ref_source": "printed",
+     "canonical_value": 1.93,
+     "canonical_unit": "mg/dL",
+     "flag": "H",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "eGFR",
+     "code": "EGFR",
+     "value": 37.0,
+     "unit": "mL/min/1.73m2",
+     "ref_text": null,
+     "ref_low": 60.0,
+     "ref_high": null,
+     "ref_source": "fallback",
+     "canonical_value": 37.0,
+     "canonical_unit": "mL/min/1.73m2",
+     "flag": "L",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "SGOT",
+     "code": "AST",
+     "value": 23.0,
+     "unit": "U/L",
+     "ref_text": null,
+     "ref_low": null,
+     "ref_high": 40.0,
+     "ref_source": "fallback",
+     "canonical_value": 23.0,
+     "canonical_unit": "U/L",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "SGPT",
+     "code": "ALT",
+     "value": 34.0,
+     "unit": "U/L",
+     "ref_text": null,
+     "ref_low": null,
+     "ref_high": 40.0,
+     "ref_source": "fallback",
+     "canonical_value": 34.0,
+     "canonical_unit": "U/L",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "Uric",
+     "code": "URIC",
+     "value": 4.3,
+     "unit": "mg/dL",
+     "ref_text": "3.4-7.0",
+     "ref_low": 3.4,
+     "ref_high": 7.0,
+     "ref_source": "printed",
+     "canonical_value": 4.3,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    }
+   ],
+   "issues": []
+  },
+  {
+   "report_id": "P015_2024",
+   "is_lab_report": true,
+   "report_date": "2024-06-05",
+   "patient_age": 69,
+   "patient_sex": "M",
+   "tests": [
+    {
+     "raw_name": "FBG",
+     "code": "GLU",
+     "value": 548.0,
+     "unit": "mg/dL",
+     "ref_text": "70-99",
+     "ref_low": 70.0,
+     "ref_high": 99.0,
+     "ref_source": "printed",
+     "canonical_value": 548.0,
+     "canonical_unit": "mg/dL",
+     "flag": "H",
+     "critical": true,
+     "issues": [],
+     "provenance": [
+      "agent จับคู่ชื่อ 'FBG' → GLU (FBG คือ Fasting Blood Glucose ตรงกับรหัส GLU)"
+     ]
+    },
+    {
+     "raw_name": "T-Chol",
+     "code": "CHOL",
+     "value": 188.0,
+     "unit": "mg/dL",
+     "ref_text": "< 200",
+     "ref_low": null,
+     "ref_high": 200.0,
+     "ref_source": "printed",
+     "canonical_value": 188.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "HDL",
+     "code": "HDL",
+     "value": 51.0,
+     "unit": "mg/dL",
+     "ref_text": "> 40",
+     "ref_low": 40.0,
+     "ref_high": null,
+     "ref_source": "printed",
+     "canonical_value": 51.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "LDL",
+     "code": "LDL",
+     "value": 121.0,
+     "unit": "mg/dL",
+     "ref_text": "< 130",
+     "ref_low": null,
+     "ref_high": 130.0,
+     "ref_source": "printed",
+     "canonical_value": 121.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "Trig",
+     "code": "TG",
+     "value": 79.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "ref_low": null,
+     "ref_high": 150.0,
+     "ref_source": "fallback",
+     "canonical_value": 79.0,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": [
+      "agent จับคู่ชื่อ 'Trig' → TG (Trig คือ Triglyceride ตรงกับรหัส TG)"
+     ]
+    },
+    {
+     "raw_name": "BUN",
+     "code": "BUN",
+     "value": 34.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "ref_low": 7.0,
+     "ref_high": 20.0,
+     "ref_source": "fallback",
+     "canonical_value": 34.0,
+     "canonical_unit": "mg/dL",
+     "flag": "H",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "Cr",
+     "code": "CREA",
+     "value": 1.95,
+     "unit": "mg/dL",
+     "ref_text": "0.70-1.30",
+     "ref_low": 0.7,
+     "ref_high": 1.3,
+     "ref_source": "printed",
+     "canonical_value": 1.95,
+     "canonical_unit": "mg/dL",
+     "flag": "H",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "eGFR",
+     "code": "EGFR",
+     "value": 37.0,
+     "unit": "mL/min/1.73m2",
+     "ref_text": null,
+     "ref_low": 60.0,
+     "ref_high": null,
+     "ref_source": "fallback",
+     "canonical_value": 37.0,
+     "canonical_unit": "mL/min/1.73m2",
+     "flag": "L",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "SGOT",
+     "code": "AST",
+     "value": 24.0,
+     "unit": "U/L",
+     "ref_text": "< 40",
+     "ref_low": null,
+     "ref_high": 40.0,
+     "ref_source": "printed",
+     "canonical_value": 24.0,
+     "canonical_unit": "U/L",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "SGPT",
+     "code": "ALT",
+     "value": 33.0,
+     "unit": "U/L",
+     "ref_text": "< 40",
+     "ref_low": null,
+     "ref_high": 40.0,
+     "ref_source": "printed",
+     "canonical_value": 33.0,
+     "canonical_unit": "U/L",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    },
+    {
+     "raw_name": "Uric",
+     "code": "URIC",
+     "value": 4.3,
+     "unit": "mg/dL",
+     "ref_text": "3.4-7.0",
+     "ref_low": 3.4,
+     "ref_high": 7.0,
+     "ref_source": "printed",
+     "canonical_value": 4.3,
+     "canonical_unit": "mg/dL",
+     "flag": "N",
+     "critical": false,
+     "issues": [],
+     "provenance": []
+    }
+   ],
+   "issues": []
+  }
+ ],
+ "trends": [
+  {
+   "code": "GLU",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 160.0,
+   "to_value": 548.0,
+   "unit": "mg/dL",
+   "direction": "เพิ่มขึ้น",
+   "status": "แย่ลง",
+   "change_pct": 242.5
+  },
+  {
+   "code": "CHOL",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 183.0,
+   "to_value": 188.0,
+   "unit": "mg/dL",
+   "direction": "คงที่",
+   "status": "คงที่",
+   "change_pct": 2.7
+  },
+  {
+   "code": "HDL",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 55.0,
+   "to_value": 51.0,
+   "unit": "mg/dL",
+   "direction": "ลดลง",
+   "status": "คงที่",
+   "change_pct": -7.3
+  },
+  {
+   "code": "LDL",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 113.0,
+   "to_value": 121.0,
+   "unit": "mg/dL",
+   "direction": "เพิ่มขึ้น",
+   "status": "คงที่",
+   "change_pct": 7.1
+  },
+  {
+   "code": "TG",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 72.0,
+   "to_value": 79.0,
+   "unit": "mg/dL",
+   "direction": "เพิ่มขึ้น",
+   "status": "คงที่",
+   "change_pct": 9.7
+  },
+  {
+   "code": "BUN",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 32.0,
+   "to_value": 34.0,
+   "unit": "mg/dL",
+   "direction": "เพิ่มขึ้น",
+   "status": "แย่ลง",
+   "change_pct": 6.2
+  },
+  {
+   "code": "CREA",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 1.93,
+   "to_value": 1.95,
+   "unit": "mg/dL",
+   "direction": "คงที่",
+   "status": "คงที่",
+   "change_pct": 1.0
+  },
+  {
+   "code": "EGFR",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 37.0,
+   "to_value": 37.0,
+   "unit": "mL/min/1.73m2",
+   "direction": "คงที่",
+   "status": "คงที่",
+   "change_pct": 0.0
+  },
+  {
+   "code": "AST",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 23.0,
+   "to_value": 24.0,
+   "unit": "U/L",
+   "direction": "คงที่",
+   "status": "คงที่",
+   "change_pct": 4.3
+  },
+  {
+   "code": "ALT",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 34.0,
+   "to_value": 33.0,
+   "unit": "U/L",
+   "direction": "คงที่",
+   "status": "คงที่",
+   "change_pct": -2.9
+  },
+  {
+   "code": "URIC",
+   "from_report": "P015_2023",
+   "to_report": "P015_2024",
+   "from_value": 4.3,
+   "to_value": 4.3,
+   "unit": "mg/dL",
+   "direction": "คงที่",
+   "status": "คงที่",
+   "change_pct": 0.0
+  }
+ ],
+ "critical_alerts": [
+  "⚠️ น้ำตาลในเลือด (FBG) = 548 mg/dL อยู่ในระดับวิกฤต ควรติดต่อแพทย์หรือไปโรงพยาบาลโดยเร็ว"
+ ],
+ "explanation": "สรุปผลตรวจล่าสุดพบมีค่าผิดปกติและค่าวิกฤตที่ต้องพบแพทย์เพื่อรับการดูแลโดยด่วน\n\n**ค่าที่ผิดปกติ (จากผลตรวจ 2024-06-05):**\n* **FBG (น้ำตาลในเลือด - ค่าวิกฤต):** 548.0 mg/dL (สูงกว่าค่าอ้างอิง 70.0 - 99.0) วัดระดับน้ำตาลกลูโคสในเลือด\n* **BUN (1):** 34.0 mg/dL (สูงกว่าค่าอ้างอิง 7 - 20) วัดของเสียจากโปรตีนเพื่อประเมินการทำงานของไต\n* **Cr (ครีเอตินิน):** 1.95 mg/dL (สูงกว่าค่าอ้างอิง 0.7 - 1.3) วัดของเสียในเลือดเพื่อประเมินการทำงานของไต\n* **eGFR:** 37.0 mL/min/1.73m2 (ต่ำกว่าค่าอ้างอิง 60) ประเมินอัตราการกรองของไต\n\n**แนวโน้มจากปีก่อน (2023 ถึง 2024):**\n* **FBG:** เพิ่มขึ้น (แย่ลง) จาก 160.0 เป็น 548.0 mg/dL\n* **BUN:** เพิ่มขึ้น (แย่ลง) จาก 32.0 เป็น 34.0 mg/dL\n* **Cr, eGFR, ไขมัน และค่าตับ:** ส่วนใหญ่คงที่\n\n**คำถามที่ควถามแพทย์:**\n1. ระดับน้ำตาลในเลือดที่สูงมากในครั้งนี้ จำเป็นต้องได้รับการปรับแผนการรักษาอย่างไรบ้าง?\n2. ค่าการทำงานของไต (BUN, Cr, eGFR) ที่ผิดปกติต้องได้รับการดูแลติดตามเพิ่มเติมอย่างไร?",
+ "explanation_blocked": false,
+ "agent_trace": [
+  {
+   "step": 0,
+   "event": "start",
+   "issues": [
+    {
+     "report_id": "P015_2023",
+     "row": 0,
+     "raw_name": "FBG",
+     "value": 160.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "issues": [
+      "unknown_name (ไม่รู้จักชื่อรายการตรวจ)"
+     ]
+    },
+    {
+     "report_id": "P015_2023",
+     "row": 4,
+     "raw_name": "Trig",
+     "value": 72.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "issues": [
+      "unknown_name (ไม่รู้จักชื่อรายการตรวจ)"
+     ]
+    },
+    {
+     "report_id": "P015_2024",
+     "row": 0,
+     "raw_name": "FBG",
+     "value": 548.0,
+     "unit": "mg/dL",
+     "ref_text": "70-99",
+     "issues": [
+      "unknown_name (ไม่รู้จักชื่อรายการตรวจ)"
+     ]
+    },
+    {
+     "report_id": "P015_2024",
+     "row": 4,
+     "raw_name": "Trig",
+     "value": 79.0,
+     "unit": "mg/dL",
+     "ref_text": null,
+     "issues": [
+      "unknown_name (ไม่รู้จักชื่อรายการตรวจ)"
+     ]
+    }
+   ]
+  },
+  {
+   "step": 1,
+   "tool": "lookup_test_name",
+   "args": {
+    "raw_name": "FBG"
+   },
+   "result": "{\"matched_code\": null, \"catalog\": [{\"code\": \"GLU\", \"name_en\": \"Fasting Plasma Glucose\", \"name_th\": \"น้ำตาลในเลือด\", \"unit\": \"mg/dL\"}, {\"code\": \"HBA1C\", \"name_en\": \"Hemoglobin A1c\", \"name_th\": \"น้ำตาลสะสม\", \"unit\": \"%\"}, {\"code\": \"CHOL\", \"name_en\": \"Total Cholesterol\", \"name_th\": \"คอเลสเตอรอลรวม\", \"unit\": \"mg/dL\"}, {\"code\": \"HDL\", \"name_en\": \"HDL Cholesterol\", \"name_th\": \"ไขมันดี\", \"unit\": \"mg/dL\"}…"
+  },
+  {
+   "step": 2,
+   "tool": "lookup_test_name",
+   "args": {
+    "raw_name": "Trig"
+   },
+   "result": "{\"matched_code\": null, \"catalog\": [{\"code\": \"GLU\", \"name_en\": \"Fasting Plasma Glucose\", \"name_th\": \"น้ำตาลในเลือด\", \"unit\": \"mg/dL\"}, {\"code\": \"HBA1C\", \"name_en\": \"Hemoglobin A1c\", \"name_th\": \"น้ำตาลสะสม\", \"unit\": \"%\"}, {\"code\": \"CHOL\", \"name_en\": \"Total Cholesterol\", \"name_th\": \"คอเลสเตอรอลรวม\", \"unit\": \"mg/dL\"}, {\"code\": \"HDL\", \"name_en\": \"HDL Cholesterol\", \"name_th\": \"ไขมันดี\", \"unit\": \"mg/dL\"}…"
+  },
+  {
+   "step": 3,
+   "tool": "set_test_code",
+   "args": {
+    "row": 0,
+    "code": "GLU",
+    "report_id": "P015_2023",
+    "reason": "FBG คือ Fasting Blood Glucose ตรงกับรหัส GLU"
+   },
+   "result": "{\"ok\": true, \"row_now\": {\"code\": \"GLU\", \"flag\": \"H\", \"issues\": []}}"
+  },
+  {
+   "step": 4,
+   "tool": "set_test_code",
+   "args": {
+    "reason": "Trig คือ Triglyceride ตรงกับรหัส TG",
+    "report_id": "P015_2023",
+    "code": "TG",
+    "row": 4
+   },
+   "result": "{\"ok\": true, \"row_now\": {\"code\": \"TG\", \"flag\": \"N\", \"issues\": []}}"
+  },
+  {
+   "step": 5,
+   "tool": "set_test_code",
+   "args": {
+    "report_id": "P015_2024",
+    "reason": "FBG คือ Fasting Blood Glucose ตรงกับรหัส GLU",
+    "row": 0,
+    "code": "GLU"
+   },
+   "result": "{\"ok\": true, \"row_now\": {\"code\": \"GLU\", \"flag\": \"H\", \"issues\": []}}"
+  },
+  {
+   "step": 6,
+   "tool": "set_test_code",
+   "args": {
+    "report_id": "P015_2024",
+    "row": 4,
+    "code": "TG",
+    "reason": "Trig คือ Triglyceride ตรงกับรหัส TG"
+   },
+   "result": "{\"ok\": true, \"row_now\": {\"code\": \"TG\", \"flag\": \"N\", \"issues\": []}}"
+  },
+  {
+   "step": 7,
+   "tool": "finish",
+   "args": {
+    "note": "กำหนดรหัสมาตรฐานให้ FBG เป็น GLU และ Trig เป็น TG ทั้งสองใบตรวจเรียบร้อยแล้ว"
+   },
+   "result": "{\"ok\": true}"
+  },
+  {
+   "event": "end",
+   "tool_calls": 7,
+   "remaining_issues": []
+  }
+ ],
+ "llm_calls": 6,
+ "input_tokens": 18856,
+ "output_tokens": 1906,
+ "latency_s": 39.41
+}

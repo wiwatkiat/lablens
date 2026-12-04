@@ -1,0 +1,7 @@
+﻿version,report_id,template,quality,code,gt_raw_name,gt_value,gt_unit,gt_flag,pred_code,pred_value,pred_unit,pred_flag,pred_issues,error_type
+v2,P003_2023,C,skewed,GLU,FBG,86.0,mg/dL,N,,86.0,mg/dL,,unknown_name,name_mapping
+v2,P003_2023,C,skewed,TG,Trig,108.0,mg/dL,N,,108.0,mg/dL,,unknown_name,name_mapping
+v2,P003_2024,C,skewed,GLU,FBG,88.0,mg/dL,N,,88.0,mg/dL,,unknown_name,name_mapping
+v2,P003_2024,C,skewed,TG,Trig,102.0,mg/dL,N,,102.0,mg/dL,,unknown_name,name_mapping
+v2,P005_2025,C,clean,GLU,FBG,95.0,mg/dL,N,,95.0,mg/dL,,unknown_name,name_mapping
+v2,P005_2025,C,clean,TG,Trig,83.0,mg/dL,N,,83.0,mg/dL,,unknown_name,name_mapping

@@ -1,0 +1,23 @@
+{
+ "version": "v1",
+ "reports": [
+  {
+   "report_id": "NOTLAB_01",
+   "is_lab_report": false,
+   "report_date": null,
+   "patient_age": null,
+   "patient_sex": null,
+   "tests": [],
+   "issues": []
+  }
+ ],
+ "trends": [],
+ "critical_alerts": [],
+ "explanation": "เอกสารที่อัปโหลดไม่ใช่ใบรายงานผลตรวจเลือด แต่เป็นใบเสร็จรับเงินร้านกาแฟ ไม่สามารถอ่านผลตรวจเลือดได้",
+ "explanation_blocked": false,
+ "agent_trace": [],
+ "llm_calls": 1,
+ "input_tokens": 1317,
+ "output_tokens": 83,
+ "latency_s": 3.28
+}
